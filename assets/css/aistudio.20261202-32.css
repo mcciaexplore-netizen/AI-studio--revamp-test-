@@ -3783,3 +3783,16 @@ a.aistudio-app-card:hover .aistudio-offering-checkout { background: var(--aistud
 @media (max-width: 991px) { .aistudio-hubapps-card { flex-basis: calc((100% - 32px) / 3); } }
 @media (max-width: 767px) { .aistudio-hubapps-card { flex-basis: calc((100% - 12px) / 2); } }
 @media (max-width: 479px) { .aistudio-hubapps-card { flex-basis: 100%; } }
+
+/* App Hub apps: 9 cards in a 3 x 3 grid + customisation line */
+.aistudio-hubapps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.aistudio-hubapps-card { flex: none; display: grid; grid-template-columns: 44px 1fr; column-gap: 14px; align-items: start; padding: 16px 18px; }
+.aistudio-hubapps-card .aistudio-hubapps-ico { grid-row: 1 / span 2; margin-bottom: 0; }
+.aistudio-hubapps-card h3 { margin: 2px 0 4px; }
+.aistudio-hubapps-custom { display: flex; align-items: center; justify-content: center; gap: 14px; margin: 24px auto 0; padding: 16px 22px; max-width: 640px; border: 1px dashed rgba(20, 80, 143, .35); border-radius: 16px; background: rgba(20, 80, 143, .05); color: #0f172a; text-align: left; }
+.aistudio-hubapps-custom-ico { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: #14508F; color: #fff; }
+.aistudio-hubapps-custom-ico svg { width: 20px; height: 20px; }
+.aistudio-hubapps-custom strong { display: block; font-size: 1.0625rem; line-height: 1.3; }
+.aistudio-hubapps-custom-sub { display: block; margin-top: 2px; font-size: .9375rem; color: #475569; }
+@media (max-width: 991px) { .aistudio-hubapps-grid { grid-template-columns: repeat(2, 1fr); } .aistudio-hubapps-card:last-child { grid-column: 1 / -1; } }
+@media (max-width: 599px) { .aistudio-hubapps-grid { grid-template-columns: 1fr; } .aistudio-hubapps-card:last-child { grid-column: auto; } .aistudio-hubapps-custom { text-align: left; } }

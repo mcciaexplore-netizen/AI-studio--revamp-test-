@@ -12,7 +12,7 @@
   <meta property="og:type" content="website">
 
   <!-- Scoped Stylesheet with cache-buster -->
-  <link rel="stylesheet" href="../../assets/css/aistudio.20261202-31.css">
+  <link rel="stylesheet" href="../../assets/css/aistudio.20261202-32.css">
 
   <!-- Classic script with defer (No ES modules, works directly from disk) -->
   <script defer src="../../assets/js/aistudio.js?v=20261211"></script>
@@ -210,7 +210,8 @@
           featuresLabel: "WHAT'S INCLUDED",
           lead: 'Everything you need, in one place.',
           features: [
-            '6+ business apps, one sign-in (Approval System, Attendance, Task Manager, CRM, Card Scanner, Digital Profile Creator, Cab Booking, Dispatch)',
+            '6+ business apps, one sign-in (Approval System, Attendance, Task Manager, CRM, Card Scanner, Digital Profile Creator, Cab Booking, Dispatch, HRMS)',
+            'HRMS for managing your people',
             'Unlimited users at no extra cost',
             'Your own database: your data stays yours',
             '10 hours of hands-on deployment support',
@@ -263,6 +264,7 @@
           <p class="aistudio-hubapps-sub">Everything below is part of your member access, with one sign-in.</p>
         </header>
         <ul class="aistudio-hubapps-grid" id="aistudio-hubapps-grid"></ul>
+        <p class="aistudio-hubapps-custom"><span class="aistudio-hubapps-custom-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6.5l3 3M4 20l1-4L16 5a2.1 2.1 0 013 3L8 19z"/></svg></span><span><strong>Customisation That Works Around Your Business</strong><span class="aistudio-hubapps-custom-sub">Every app can be tailored to the way you work.</span></span></p>
       </div>
     </section>
     <script>
@@ -273,6 +275,7 @@
           car: '<path d="M4 16v-4l1.8-4.5h12.4L20 12v4zM4 16v2.5M20 16v2.5M4 12h16"/><circle cx="7.5" cy="14.2" r=".6"/><circle cx="16.5" cy="14.2" r=".6"/>',
           task: '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3h6v3H9zM9 11h6M9 15h6"/>',
           admin: '<path d="M4 8h9M17 8h3M4 16h3M11 16h9"/><circle cx="15" cy="8" r="2"/><circle cx="9" cy="16" r="2"/>',
+          hrms: '<rect x="3" y="4" width="18" height="16" rx="2.5"/><circle cx="9" cy="10.5" r="2"/><path d="M5.8 16.5c.5-1.8 5.9-1.8 6.4 0M14.5 9.5H18M14.5 13H17"/>',
           send: '<path d="M21 3L10 14M21 3l-6.5 18-4-7.5L3 9.5z"/>',
           card: '<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="11" r="1.8"/><path d="M6 16c.6-1.6 4.4-1.6 5 0M13.5 10h4.5M13.5 14h3.5"/>',
           user: '<circle cx="12" cy="8" r="4"/><path d="M4.5 21c0-4 3.4-6.5 7.5-6.5s7.5 2.5 7.5 6.5"/>',
@@ -289,7 +292,8 @@
           ['card', 'Card Scanner', 'Turn business cards into saved contacts instantly.'],
           ['user', 'Digital Profile Creator', 'Create a shareable digital profile for you and your team.'],
           ['car', 'Cab Booking', 'Book a company cab in a few taps.'],
-          ['send', 'Dispatch', 'Create and track dispatch slips and invoices.']
+          ['send', 'Dispatch', 'Create and track dispatch slips and invoices.'],
+          ['hrms', 'HRMS', 'Manage your people, from records to leave and payroll, in one place.']
         ];
         document.getElementById('aistudio-hubapps-grid').innerHTML = APPS.map(function (a, i) {
           return '<li class="aistudio-hubapps-card t' + (i % 3) + '"><span class="aistudio-hubapps-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + I[a[0]] + '</svg></span><h3>' + a[1] + '</h3><p>' + a[2] + '</p></li>';
