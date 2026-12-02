@@ -95,7 +95,7 @@
         swaps.forEach(function (el) { el.classList.add('is-out'); });
         setTimeout(apply, 125);
       } else { apply(); }
-      sums.innerHTML = AistudioSummary.render([leftBox(n), C.summary.right]);
+      sums.innerHTML = AistudioSummary.render([C.summary.right, leftBox(n)]);
     }
 
     function select(n, focus) {
