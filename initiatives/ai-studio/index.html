@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MCCIA Applied AI Studio | Where Pune's Businesses Meet the Future of AI</title>
+  <meta name="description" content="The MCCIA AI Experience Studio is Pune's dedicated resource for MSMEs ready to go beyond AI buzzwords and actually put AI to work.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="MCCIA Applied AI Studio | Pune">
+  <meta property="og:description" content="Dedicated resource for MSMEs ready to go beyond AI buzzwords and build custom AI applications.">
+  <meta property="og:type" content="website">
+
+  <!-- Scoped Stylesheet with cache-buster -->
+  <link rel="stylesheet" href="../../assets/css/aistudio.20261202-31.css">
+
+  <!-- Classic script with defer (No ES modules, works directly from disk) -->
+  <script defer src="../../assets/js/aistudio.js?v=20261211"></script>
+</head>
+<body>
+
+  <!-- 1. Scroll Progress Bar (3px blue at top of page) -->
+  <div id="aistudio-scroll-progress" class="aistudio-scroll-progress-bar" aria-hidden="true"></div>
+
+  <!-- PREVIEW-ONLY START -->
+  <div class="aistudio-preview-banner" role="complementary" aria-label="Standalone Preview Notification">
+    <span>Standalone Preview Mode &bull; Nav &amp; Footer mimic live mcciapune.com</span>
+  </div>
+
+  <header class="aistudio-preview-header" id="aistudio-preview-header" role="banner">
+    <div class="aistudio-preview-header-container">
+      <a href="https://mcciapune.com/" class="aistudio-preview-logo" aria-label="MCCIA Home">
+        <img width="529" height="136" decoding="async" fetchpriority="high" class="aistudio-mccia-logo" src="../../assets/images/mccia-logo-transparent.png" alt="MCCIA">
+      </a>
+
+      <!-- Mobile Hamburger Toggle -->
+      <button class="aistudio-preview-nav-toggle" id="aistudio-preview-nav-toggle" aria-expanded="false" aria-controls="aistudio-preview-nav" aria-label="Toggle Navigation Menu" type="button">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="aistudio-preview-nav" id="aistudio-preview-nav" aria-label="Main Navigation">
+        <ul class="aistudio-preview-nav-list">
+          <li class="aistudio-preview-nav-item">
+            <a href="https://mcciapune.com/memberships/membership-landing-page/" class="aistudio-preview-nav-link" target="_blank" rel="noopener">MEMBERSHIP</a>
+          </li>
+          <li class="aistudio-preview-nav-item">
+            <a href="https://mcciapune.com/events/events-landing-page/" class="aistudio-preview-nav-link" target="_blank" rel="noopener">EVENTS</a>
+          </li>
+          <li class="aistudio-preview-nav-item aistudio-preview-dropdown">
+            <button class="aistudio-preview-dropdown-btn" id="aistudio-dropdown-services" aria-haspopup="true" aria-expanded="false" type="button">
+              SERVICES
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <ul class="aistudio-preview-dropdown-menu" aria-labelledby="aistudio-dropdown-services">
+              <li><a href="https://mcciapune.com/services/advisory/" target="_blank" rel="noopener">Advisory</a></li>
+              <li><a href="https://mcciapune.com/services/book-a-hall/" target="_blank" rel="noopener">Book a Hall</a></li>
+              <li><a href="https://mcciapune.com/services/members-lounge-booking/" target="_blank" rel="noopener">Members Lounge Booking</a></li>
+              <li><a href="https://mcciapune.com/services/studio-booking/" target="_blank" rel="noopener">Studio Booking</a></li>
+              <li><a href="https://mcciapune.com/services/certificate-of-origin/" target="_blank" rel="noopener">Certificate of Origin</a></li>
+              <li><a href="https://mcciapune.com/services/visa-recommendation/" target="_blank" rel="noopener">Visa Recommendation</a></li>
+              <li><a href="https://mcciapune.com/services/library/" target="_blank" rel="noopener">Library</a></li>
+              <li><a href="https://mcciapune.com/services/agri-export-facilitation-center/" target="_blank" rel="noopener">Agri Export Facilitation Center</a></li>
+              <li><a href="https://mcciapune.com/services/sustainability-desk/" target="_blank" rel="noopener">Sustainability Desk</a></li>
+              <li><a href="https://mcciapune.com/services/visitor/" target="_blank" rel="noopener">Visitor</a></li>
+            </ul>
+          </li>
+          <li class="aistudio-preview-nav-item aistudio-preview-dropdown aistudio-preview-nav-active">
+            <button class="aistudio-preview-dropdown-btn" id="aistudio-dropdown-initiatives" aria-haspopup="true" aria-expanded="false" type="button">
+              INITIATIVES
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <ul class="aistudio-preview-dropdown-menu aistudio-preview-dropdown-menu-wide" aria-labelledby="aistudio-dropdown-initiatives">
+              <li><a href="https://mcciapune.com/initiatives/auto-cluster/" target="_blank" rel="noopener">Auto Cluster</a></li>
+              <li><a href="https://mcciapune.com/initiatives/msme-helpline/" target="_blank" rel="noopener">MSME Helpline</a></li>
+              <li><a href="https://mcciapune.com/initiatives/electronics-cluster/" target="_blank" rel="noopener">Electronics Cluster</a></li>
+              <li><a href="https://mcciapune.com/initiatives/digital-directory/" target="_blank" rel="noopener">Digital Directory</a></li>
+              <li><a href="https://mcciapune.com/initiatives/manufacturing-lean-transfer/" target="_blank" rel="noopener">Mfg. Lean Transfer</a></li>
+              <li><a href="https://mcciapune.com/initiatives/cewe/" target="_blank" rel="noopener">CEWE</a></li>
+              <li><a href="https://mcciapune.com/initiatives/technology-transfer/" target="_blank" rel="noopener">Technology Transfer</a></li>
+              <li><a href="https://mcciapune.com/initiatives/pibs/" target="_blank" rel="noopener">PIBS 2027</a></li>
+              <li><a href="https://mcciapune.com/initiatives/awards/" target="_blank" rel="noopener">Awards</a></li>
+              <li><a href="https://mcciapune.com/initiatives/expo/" target="_blank" rel="noopener">Expo <span aria-hidden="true">›</span></a></li>
+              <li><a href="https://mcciapune.com/initiatives/ppcr/" target="_blank" rel="noopener">PPCR</a></li>
+              <li><a href="https://mcciapune.com/initiatives/gcc/" target="_blank" rel="noopener">GCC</a></li>
+              <li><a href="https://mcciapune.com/initiatives/urban-data-observatory/" target="_blank" rel="noopener">Urban Data Observatory</a></li>
+              <li><a href="https://mcciapune.com/initiatives/fellowship-program/" target="_blank" rel="noopener">Fellowship Program</a></li>
+              <li><a href="https://mcciapune.com/initiatives/pune-afc/" target="_blank" rel="noopener">Pune AFC</a></li>
+              <li>
+                <a href="/initiatives/ai-studio/" class="aistudio-preview-highlighted" aria-current="page">
+                  <span class="aistudio-preview-highlight-dot"></span>
+                  AI STUDIO
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="aistudio-preview-nav-item aistudio-preview-dropdown">
+            <button class="aistudio-preview-dropdown-btn" id="aistudio-dropdown-media" aria-haspopup="true" aria-expanded="false" type="button">
+              MEDIA
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <ul class="aistudio-preview-dropdown-menu" aria-labelledby="aistudio-dropdown-media">
+              <li><a href="https://mcciapune.com/media/blog/" target="_blank" rel="noopener">MCCIA Blog</a></li>
+              <li><a href="https://mcciapune.com/media/sampada/" target="_blank" rel="noopener">Sampada</a></li>
+              <li><a href="https://mcciapune.com/media/annual-report/" target="_blank" rel="noopener">Annual Report</a></li>
+              <li><a href="https://mcciapune.com/media/publications/" target="_blank" rel="noopener">Publications</a></li>
+              <li><a href="https://mcciapune.com/media/government-updates/" target="_blank" rel="noopener">Government Updates</a></li>
+            </ul>
+          </li>
+          <li class="aistudio-preview-nav-item aistudio-preview-dropdown">
+            <button class="aistudio-preview-dropdown-btn" id="aistudio-dropdown-about" aria-haspopup="true" aria-expanded="false" type="button">
+              ABOUT US
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <ul class="aistudio-preview-dropdown-menu" aria-labelledby="aistudio-dropdown-about">
+              <li><a href="https://mcciapune.com/about-us/overview/" target="_blank" rel="noopener">About MCCIA</a></li>
+              <li><a href="https://mcciapune.com/about-us/vision-and-mission/" target="_blank" rel="noopener">Vision and Mission</a></li>
+              <li><a href="https://mcciapune.com/about-us/executive-board/" target="_blank" rel="noopener">Executive Board</a></li>
+              <li><a href="https://mcciapune.com/about-us/executive-committee/" target="_blank" rel="noopener">Executive Committee</a></li>
+              <li><a href="https://mcciapune.com/about-us/committees/" target="_blank" rel="noopener">Committees <span aria-hidden="true">›</span></a></li>
+              <li><a href="https://mcciapune.com/about-us/our-team/" target="_blank" rel="noopener">Our Team</a></li>
+              <li><a href="https://mcciapune.com/about-us/past-president/" target="_blank" rel="noopener">Past President</a></li>
+              <li><a href="https://mcciapune.com/about-us/contact-us/" target="_blank" rel="noopener">Contact Us</a></li>
+              <li><a href="https://mcciapune.com/about-us/career/" target="_blank" rel="noopener">Career</a></li>
+            </ul>
+          </li>
+        </ul>
+        <div class="aistudio-preview-nav-actions">
+          <a href="https://mcciapune.com/" class="aistudio-preview-login-btn" target="_blank" rel="noopener">LOGIN</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <!-- Mobile Drawer Overlay -->
+  <div class="aistudio-preview-nav-overlay" id="aistudio-preview-nav-overlay" aria-hidden="true"></div>
+  <!-- PREVIEW-ONLY END -->
+
+  <!-- 3. Desktop Section Navigator (1024px and wider) -->
+  <nav class="aistudio-section-nav" id="aistudio-section-nav" aria-label="Page Sections Navigator">
+    <ul class="aistudio-section-nav-list">
+      <li><a href="#sec-hero" class="aistudio-nav-dot aistudio-nav-dot-active" data-section="sec-hero" aria-label="Hero Section"><span class="aistudio-nav-tooltip">Hero</span></a></li>
+      <li><a href="#sec-apps" class="aistudio-nav-dot" data-section="sec-apps" aria-label="Applications for MSMEs"><span class="aistudio-nav-tooltip">Applications</span></a></li>
+      <li><a href="#sec-about" class="aistudio-nav-dot" data-section="sec-about" aria-label="About The Initiative"><span class="aistudio-nav-tooltip">About</span></a></li>
+      <li><a href="#sec-process" class="aistudio-nav-dot" data-section="sec-process" aria-label="Our Process"><span class="aistudio-nav-tooltip">Process</span></a></li>
+      <li><a href="#sec-offerings" class="aistudio-nav-dot" data-section="sec-offerings" aria-label="Studio Offerings"><span class="aistudio-nav-tooltip">Offerings</span></a></li>
+      <li><a href="#sec-impact" class="aistudio-nav-dot" data-section="sec-impact" aria-label="On-Ground Impact"><span class="aistudio-nav-tooltip">Impact</span></a></li>
+      <li><a href="#sec-programs" class="aistudio-nav-dot" data-section="sec-programs" aria-label="Monthly Programs"><span class="aistudio-nav-tooltip">Programs</span></a></li>
+      <li><a href="#sec-stories" class="aistudio-nav-dot" data-section="sec-stories" aria-label="Featured Stories"><span class="aistudio-nav-tooltip">Stories</span></a></li>
+      <li><a href="#sec-faq" class="aistudio-nav-dot" data-section="sec-faq" aria-label="Frequently Asked Questions"><span class="aistudio-nav-tooltip">FAQ</span></a></li>
+      <li><a href="#sec-cta" class="aistudio-nav-dot" data-section="sec-cta" aria-label="Get Started"><span class="aistudio-nav-tooltip">Get Started</span></a></li>
+    </ul>
+  </nav>
+
+  <!-- ============================================================
+       MAIN CONTENT CONTAINER (Self-contained <main id="ai-studio">)
+       ============================================================ -->
+  <main id="ai-studio">
+
+    <!-- 5.1 HERO SECTION -->
+    <section class="aistudio-hero" id="sec-hero" aria-labelledby="aistudio-hero-title">
+      <div class="aistudio-hero-grid" aria-hidden="true">
+        <span class="aistudio-hero-grid-cell"></span>
+        <span class="aistudio-hero-grid-cell"></span>
+        <span class="aistudio-hero-grid-cell"></span>
+        <span class="aistudio-hero-grid-cell"></span>
+        <span class="aistudio-hero-grid-cell"></span>
+        <span class="aistudio-hero-grid-cell"></span>
+      </div>
+      <div class="aistudio-container">
+
+        <!-- Two Columns on desktop, stacked on mobile -->
+        <div class="aistudio-hero-split">
+          <!-- Left Column -->
+          <div class="aistudio-hero-text-col">
+            <div class="aistudio-hero-badge">
+              <span class="aistudio-hero-badge-dot" aria-hidden="true"></span>
+              MCCIA Applied AI Studio
+            </div>
+
+            <h1 id="aistudio-hero-title" class="aistudio-hero-title">
+              Where Pune's Businesses Meet the <span class="aistudio-highlight-blue">Future</span> of <span class="aistudio-highlight-green">AI</span>
+            </h1>
+
+            <p class="aistudio-hero-text">
+              The MCCIA AI Experience Studio is Pune's dedicated resource for MSMEs ready to go beyond AI buzzwords and actually put AI to work.
+            </p>
+
+            <div class="aistudio-hero-cta">
+              <a 
+                href="https://mccia-connect.vercel.app/book/ai-consultation" 
+                class="aistudio-btn aistudio-btn-primary" 
+                target="_blank" 
+                rel="noopener noreferrer">
+                Book Consultation
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="17" rx="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+              </a>
+            </div>
+
+            <!-- Two lines with green check icons -->
+            <ul class="aistudio-hero-checklist">
+              <li class="aistudio-hero-check-item">
+                <svg class="aistudio-check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+                <span>600+ unique companies benefitted</span>
+              </li>
+              <li class="aistudio-hero-check-item">
+                <svg class="aistudio-check-icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+                <span>1,700+ Pune businesses have taken the first step</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Right Column: Abstract product-style visual (aria-hidden="true") -->
+          <div class="aistudio-hero-visual-col" id="aistudio-hero-visual-col" aria-hidden="true">
+            <div class="aistudio-hero-visual-wrapper">
+              <!-- Soft diagonal gradient shape (CSS only, responds to mouse parallax) -->
+              <div class="aistudio-hero-diag-shape" id="aistudio-hero-diag-shape"></div>
+
+              <!-- Frosted-glass panel holding dashboard mock -->
+              <div class="aistudio-hero-frosted-panel" id="aistudio-hero-frosted-panel">
+                <div class="aistudio-mock-topbar">
+                  <div class="aistudio-mock-title">
+                    <span class="aistudio-mock-title-dot"></span>
+                    Applied AI Operations
+                  </div>
+                  <span class="aistudio-mock-status">Active Pipeline</span>
+                </div>
+
+                <!-- Grey skeleton rows -->
+                <div class="aistudio-mock-row">
+                  <div class="aistudio-mock-box aistudio-mock-box-sm"></div>
+                  <div class="aistudio-mock-box aistudio-mock-box-lg"></div>
+                  <div class="aistudio-mock-box aistudio-mock-box-full"></div>
+                </div>
+                <div class="aistudio-mock-row">
+                  <div class="aistudio-mock-box aistudio-mock-box-sm"></div>
+                  <div class="aistudio-mock-box aistudio-mock-box-md"></div>
+                  <div class="aistudio-mock-box aistudio-mock-box-full"></div>
+                </div>
+
+                <!-- Floating white card titled "Companies benefitted" with 600+ and blue/green progress bar -->
+                <div class="aistudio-hero-floating-card">
+                  <div class="aistudio-floating-header">
+                    <span class="aistudio-floating-label">Companies benefitted</span>
+                    <span class="aistudio-floating-badge">+42% MoM</span>
+                  </div>
+                  <div class="aistudio-floating-value">600+</div>
+                  <div class="aistudio-progress-track">
+                    <div class="aistudio-progress-fill"></div>
+                  </div>
+                </div>
+
+                <!-- Another skeleton row -->
+                <div class="aistudio-mock-row">
+                  <div class="aistudio-mock-box aistudio-mock-box-md"></div>
+                  <div class="aistudio-mock-box aistudio-mock-box-full"></div>
+                </div>
+
+                <!-- Under panel: Row of small decorative pill tags (not links) -->
+                <div class="aistudio-mock-tags">
+                  <span class="aistudio-mock-tag">Consultations</span>
+                  <span class="aistudio-mock-tag">Custom Apps</span>
+                  <span class="aistudio-mock-tag">Ready-to-Deploy Tools</span>
+                  <span class="aistudio-mock-tag">AI Hackathon</span>
+                  <span class="aistudio-mock-tag">Tech Pe Charcha</span>
+                  <span class="aistudio-mock-tag">Workshops</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Studio metrics: static bands, numbers count up once when scrolled into view -->
+                <div class="aistudio-stats aistudio-stats-strip" id="aistudio-stats" data-mode="marquee"></div>
+
+
+      </div>
+    </section>
+
+    <!-- 5.1b APPLICATIONS FOR MSMEs  (all copy and links live in APPS_CONTENT in the script right below) -->
+    <section class="aistudio-section" id="sec-apps" aria-labelledby="aistudio-apps-heading">
+      <div class="aistudio-container" id="aistudio-apps-root"></div>
+    </section>
+    <script>
+      /* ===== Applications for MSMEs: edit the text, images and links here ===== */
+      var APPS_CONTENT = {
+        header: {
+          eyebrow: 'FOR MSMEs',
+          heading: 'Applications built for MSMEs',
+          subtext: "Practical tools from MCCIA's AI Experience Studio, ready to use."
+        },
+        cards: [
+          {
+            title: 'MCCIA App Hub',
+            tag: '',
+            tagline: 'One front office for every MCCIA application',
+            features: [
+              '6+ apps for MSMEs, in one place',
+              'One sign-in opens every app',
+              'Works on desktop and mobile',
+              'Customisation That Works Around Your Business'
+            ],
+            image: { src: '../../assets/images/app-hub-home.jpg', width: 1400, height: 689, alt: 'MCCIA App Hub home screen listing the applications available to a member' },
+            button: 'Explore App Hub',
+            href: 'app-hub.html'
+          },
+          {
+            title: 'ERPOne',
+            tag: 'by MCCIA',
+            tagline: 'Simple tools. Big results.',
+            features: [
+              'Enquiries, quotations, orders, planning and stock in one place',
+              'Quotations priced automatically from your rate card',
+              'CRM with follow-up reminders',
+              'Customisation That Works Around Your Business'
+            ],
+            image: { src: '../../assets/images/erpone-screen.jpg', width: 1400, height: 687, alt: 'ERPOne home screen with quick actions and an enquiries summary' },
+            button: 'Explore ERPOne',
+            href: 'erp.html'
+          }
+        ]
+      };
+      (function () {
+        var root = document.getElementById('aistudio-apps-root');
+        if (!root) return;
+        var esc = function (t) { return String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); };
+        var tick = '<svg class="aistudio-ap-tick" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg>';
+        var h = APPS_CONTENT.header;
+        var html = '<div class="aistudio-section-header">' +
+          '<span class="aistudio-section-label">' + esc(h.eyebrow) + '</span>' +
+          '<h2 id="aistudio-apps-heading" class="aistudio-section-title">' + esc(h.heading) + '</h2>' +
+          '<p class="aistudio-section-intro">' + esc(h.subtext) + '</p></div>' +
+          '<div class="aistudio-ap-grid">';
+        APPS_CONTENT.cards.forEach(function (c) {
+          html += '<a class="aistudio-ap-card" href="' + esc(c.href) + '" aria-label="' + esc(c.button) + '">' +
+            '<span class="aistudio-ap-shot"><img src="' + esc(c.image.src) + '" width="' + c.image.width + '" height="' + c.image.height + '" alt="' + esc(c.image.alt) + '" loading="lazy" decoding="async"></span>' +
+            '<span class="aistudio-ap-body">' +
+            '<span class="aistudio-ap-head"><h3 class="aistudio-ap-title">' + esc(c.title) + '</h3>' +
+            (c.tag ? '<span class="aistudio-ap-tag">' + esc(c.tag) + '</span>' : '') + '</span>' +
+            '<p class="aistudio-ap-tagline">' + esc(c.tagline) + '</p>' +
+            '<ul class="aistudio-ap-feats">' + c.features.map(function (f) { return '<li>' + tick + '<span>' + esc(f) + '</span></li>'; }).join('') + '</ul>' +
+            '<span class="aistudio-ap-btn">' + esc(c.button) + ' <span aria-hidden="true">&rarr;</span></span>' +
+            '</span></a>';
+        });
+        root.innerHTML = html + '</div>';
+      })();
+    </script>
+
+    <!-- 5.2 ABOUT THE INITIATIVE -->
+    <section class="aistudio-section aistudio-section-alt" id="sec-about" aria-labelledby="aistudio-about-title">
+      <div class="aistudio-container">
+        <div class="aistudio-about-grid">
+          <div>
+            <span class="aistudio-section-label">About The Initiative</span>
+            <h2 id="aistudio-about-title" class="aistudio-section-title">Inclusive Digital Growth for MSMEs</h2>
+            <p class="aistudio-about-lead">
+              Launched in 2024 by MCCIA, the AI Experience Studio was built on a simple insight: most MSMEs don't need a lecture on AI, they need a trusted partner to help them apply it.
+            </p>
+            <p class="aistudio-about-body">
+              We started by helping businesses identify where AI could save time, cut costs, and improve efficiency. As our work deepened, it became clear that off-the-shelf tools weren't enough for every challenge. Today, the studio supports MSMEs end-to-end: from understanding AI's potential to building and deploying custom applications tailored to their exact needs.
+            </p>
+            <div class="aistudio-about-quote-box">
+              <p class="aistudio-about-quote-text">
+                "We don't just advise. We build, test, and deploy, alongside you."
+              </p>
+            </div>
+          </div>
+
+          <!-- Two-point timeline with animated vertical draw line -->
+          <div>
+            <div class="aistudio-timeline-stack" id="aistudio-timeline-stack">
+              <div class="aistudio-timeline-line-track" aria-hidden="true">
+                <div class="aistudio-timeline-line-fill" id="aistudio-timeline-line-fill"></div>
+              </div>
+
+              <div class="aistudio-timeline-item aistudio-reveal">
+                <div class="aistudio-timeline-dot"></div>
+                <div class="aistudio-timeline-card">
+                  <span class="aistudio-timeline-badge">2024</span>
+                  <h3 class="aistudio-timeline-title">MCCIA AI Series Launched</h3>
+                  <p class="aistudio-timeline-desc">
+                    Statewide Boot Camps and virtual webinars reaching 1,115 active participants across Maharashtra.
+                  </p>
+                </div>
+              </div>
+
+              <div class="aistudio-timeline-item aistudio-reveal">
+                <div class="aistudio-timeline-dot"></div>
+                <div class="aistudio-timeline-card">
+                  <span class="aistudio-timeline-badge">June 2025</span>
+                  <h3 class="aistudio-timeline-title">Dedicated Applied AI Studio</h3>
+                  <p class="aistudio-timeline-desc">
+                    Transitioned from general awareness programs to direct, hands-on implementation and technical assessments.
+                  </p>
+                </div>
+              </div>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.3 OUR PROCESS (3 Steps with animated connector line) -->
+    <section class="aistudio-section" id="sec-process" aria-labelledby="aistudio-process-heading">
+      <div class="aistudio-container">
+        <div class="aistudio-section-header">
+          <span class="aistudio-section-label"><svg class="aistudio-process-label-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 8.5 3l7 3 5.5-2.5v15L15.5 21l-7-3L3 20.5v-15Z"></path><path d="M8.5 3v15M15.5 6v15"></path></svg>Our Process</span>
+          <h2 id="aistudio-process-heading" class="aistudio-section-title">Your AI Journey in 3 Steps</h2>
+        </div>
+        <div class="aistudio-process-grid" id="aistudio-process-grid">
+          <!-- Animated process connector line -->
+          <div class="aistudio-process-line-track" aria-hidden="true">
+            <div class="aistudio-process-line-fill" id="aistudio-process-line-fill"></div>
+          </div>
+
+          <div class="aistudio-card aistudio-process-card aistudio-reveal">
+            <div class="aistudio-process-circle">01</div>
+            <h3 class="aistudio-process-title">Consult</h3>
+            <p class="aistudio-process-desc">
+              We understand your business, challenges, and goals through a focused one-on-one session.
+            </p>
+          </div>
+          <div class="aistudio-card aistudio-process-card aistudio-reveal">
+            <div class="aistudio-process-circle">02</div>
+            <h3 class="aistudio-process-title">Build</h3>
+            <p class="aistudio-process-desc">
+              We design and develop a solution, whether a ready-made tool or a fully custom application.
+            </p>
+          </div>
+          <div class="aistudio-card aistudio-process-card aistudio-reveal">
+            <div class="aistudio-process-circle">03</div>
+            <h3 class="aistudio-process-title">Deploy &amp; Grow</h3>
+            <p class="aistudio-process-desc">
+              We deploy, train your team, and continue supporting you with follow-up sessions and workshops.
+            </p>
+          </div>
+        </div>
+        <div class="aistudio-process-offerings" id="aistudio-process-offerings"></div>
+      </div>
+    </section>
+
+    <!-- 5.4 STUDIO OFFERINGS (3 Pillars) -->
+    <section class="aistudio-section aistudio-section-alt" id="sec-offerings" aria-labelledby="aistudio-offerings-heading">
+      <div class="aistudio-container">
+        <div class="aistudio-section-header">
+          <span class="aistudio-section-label">Studio Offerings</span>
+          <h2 id="aistudio-offerings-heading" class="aistudio-section-title">How We Enable Builders</h2>
+          <p class="aistudio-section-intro">
+            Rather than offering abstract training courses or dependency-heavy consulting, the MCCIA Applied AI Studio delivers impact through three structured pillars:
+          </p>
+        </div>
+
+        <div class="aistudio-offerings-grid">
+          <!-- Pillar 1 -->
+          <div class="aistudio-card aistudio-offering-card aistudio-reveal">
+            <div class="aistudio-offering-media">
+              <img width="1024" height="774" decoding="async"
+                src="../../assets/images/ai-consultation.jpg"
+                alt="MCCIA AI Studio – one-on-one AI consultation session with a business owner"
+                class="aistudio-offering-photo"
+                loading="lazy"
+              >
+            </div>
+            <h3 class="aistudio-offering-title">Personalised AI Consultations</h3>
+            <p class="aistudio-offering-tagline">Understand exactly where AI fits in your business.</p>
+            <p class="aistudio-offering-body">
+              We sit down with your team, understand your workflows, and map out the AI opportunities that will have the biggest impact, quickly. No jargon. No generic advice. Just practical guidance tailored to your business.
+            </p>
+            <a class="aistudio-offering-checkout" href="https://mccia-connect.vercel.app/book/ai-consultation" target="_blank" rel="noopener">Book a consultation <span aria-hidden="true">&rarr;</span></a>
+          </div>
+
+          <!-- Pillar 2 -->
+          <div class="aistudio-card aistudio-offering-card aistudio-reveal">
+            <div class="aistudio-offering-media">
+              <img width="955" height="528" decoding="async"
+                src="../../assets/images/custom-app-development.png"
+                alt="MCCIA AI Studio – gallery of custom AI applications built for businesses"
+                class="aistudio-offering-photo aistudio-offering-photo-contain"
+                loading="lazy"
+              >
+            </div>
+            <h3 class="aistudio-offering-title">Custom App Development</h3>
+            <p class="aistudio-offering-tagline">When off-the-shelf tools aren't enough, we help you build them.</p>
+            <p class="aistudio-offering-body">
+              Our team helps you conceptualise, design, develop, and deploy AI applications tailored to your specific processes and goals. From the first whiteboard session to go-live, we collaborate closely at every stage, including post-launch workshops, training, and structured follow-ups.
+            </p>
+            <a class="aistudio-offering-checkout" href="https://mccia-get-my-app-delta.vercel.app/#/apps" target="_blank" rel="noopener">Check out <span aria-hidden="true">&rarr;</span></a>
+          </div>
+
+          <!-- Pillar 3 -->
+          <div class="aistudio-card aistudio-offering-card aistudio-reveal">
+            <div class="aistudio-offering-media">
+              <img width="1280" height="960" decoding="async"
+                src="../../assets/images/ready-to-deploy-class.jpg"
+                alt="MCCIA AI Studio – participants with laptops at a hands-on AI workshop"
+                class="aistudio-offering-photo"
+                loading="lazy"
+              >
+            </div>
+            <h3 class="aistudio-offering-title">Hands-On AI Workshops</h3>
+            <p class="aistudio-offering-tagline">Learn by doing, and take working AI skills back to your business.</p>
+            <p class="aistudio-offering-body">
+              Practical, instructor-led sessions designed for MSME owners and their teams. We cover AI tools, prompt engineering, marketing and content, customer support, and report automation, so you leave with skills you can use at work the next day. No jargon, just hands-on practice.
+            </p>
+            <a class="aistudio-offering-checkout" href="https://mcciapune.com/events/events-landing-page/?location_id=5&amp;program=ai-workshop" target="_blank" rel="noopener">Register for a workshop <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.5 ON-GROUND IMPACT -->
+    <section class="aistudio-section aistudio-section-alt" id="sec-impact" aria-labelledby="aistudio-impact-heading">
+      <div class="aistudio-container">
+        <div class="aistudio-section-header">
+          <span class="aistudio-section-label">On-Ground Impact</span>
+          <h2 id="aistudio-impact-heading" class="aistudio-section-title">Studio Consultations &amp; Technical Workshops</h2>
+          <p class="aistudio-section-intro">
+            Direct enablement numbers and operational success stories driven by the MCCIA Applied AI Studio team on-site:
+          </p>
+        </div>
+
+        <div class="aistudio-impact-groups">
+          <!-- Group 1: 1-on-1 Consultations -->
+          <div class="aistudio-impact-group-card aistudio-reveal">
+            <h3 class="aistudio-impact-group-title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+              1-on-1 Consultations
+            </h3>
+            <div class="aistudio-impact-stat-items">
+              <div class="aistudio-impact-stat-item">
+                <div class="aistudio-impact-num" data-target="720" data-suffix="+" style="font-size: clamp(1.9rem, 2.4vw, 2.2rem) !important; font-weight: 600 !important; letter-spacing: -0.02em !important; line-height: 1 !important; text-shadow: none !important;">720+</div>
+                <div>
+                  <h4 class="aistudio-impact-label">Unique Companies Benefitted</h4>
+                  <p class="aistudio-impact-desc">
+                    Custom operational assessments and tech deployment paths tailored to individual workflows.
+                  </p>
+                </div>
+              </div>
+
+              <div class="aistudio-impact-stat-item">
+                <div class="aistudio-impact-num" data-target="100" data-suffix="+" style="font-size: clamp(1.9rem, 2.4vw, 2.2rem) !important; font-weight: 600 !important; letter-spacing: -0.02em !important; line-height: 1 !important; text-shadow: none !important;">100+</div>
+                <div>
+                  <h4 class="aistudio-impact-label">Building Custom AI Apps</h4>
+                  <p class="aistudio-impact-desc">
+                    Active MSMEs co-developing custom applications to solve their unique business constraints.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Group 2: Technical Workshops -->
+          <div class="aistudio-impact-group-card aistudio-reveal">
+            <h3 class="aistudio-impact-group-title">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+              </svg>
+              Technical Workshops
+            </h3>
+            <div class="aistudio-impact-stat-items">
+              <div class="aistudio-impact-stat-item">
+                <div class="aistudio-impact-num" data-target="436" data-suffix="+" style="font-size: clamp(1.9rem, 2.4vw, 2.2rem) !important; font-weight: 600 !important; letter-spacing: -0.02em !important; line-height: 1 !important; text-shadow: none !important;">436+</div>
+                <div>
+                  <h4 class="aistudio-impact-label">Unique Companies Attended / Benefitted</h4>
+                  <p class="aistudio-impact-desc">
+                    Collaborative district-level workshops and training sessions focused on technical scaling.
+                  </p>
+                </div>
+              </div>
+
+              <div class="aistudio-impact-stat-item">
+                <div class="aistudio-impact-num aistudio-impact-num-green" data-target="80" data-suffix="%" style="font-size: clamp(1.9rem, 2.4vw, 2.2rem) !important; font-weight: 600 !important; letter-spacing: -0.02em !important; line-height: 1 !important; text-shadow: none !important;">80%</div>
+                <div>
+                  <h4 class="aistudio-impact-label">Workflow Efficiency Gains</h4>
+                  <p class="aistudio-impact-desc">
+                    Average efficiency improvement reported by participants using AI tools in their daily tasks.
+                  </p>
+                </div>
+              </div>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.6 MONTHLY PROGRAMS -->
+    <section class="aistudio-section" id="sec-programs" aria-labelledby="aistudio-programs-heading">
+      <div class="mp-stage">
+        <div class="aistudio-container mp-head">
+        <div class="aistudio-section-header">
+          <h2 id="aistudio-programs-heading" class="aistudio-section-title">Monthly Programs</h2>
+          <p class="aistudio-section-intro">
+            Recurring community-driven events to keep MSMEs engaged, inspired, and growing with AI every month:
+          </p>
+        </div>
+      </div>
+        <div class="mp-line" aria-hidden="true"><span class="mp-line-fill"></span><i class="mp-node mp-node-one"></i><i class="mp-node mp-node-two"></i></div>
+        <div class="mp-display">
+          <div class="mp-screen mp-screen-one mp-screen-active" data-screen="0">
+            <div class="mp-program-visual">
+              <img width="1265" height="846" decoding="async"
+                src="../../assets/images/ai-hackathon.jpg"
+                alt="AI Hackathon – participants building solutions on laptops during an MCCIA session"
+                loading="lazy"
+              >
+            </div>
+          </div>
+          <article class="mp-screen mp-screen-two" data-screen="1">
+            <div class="mp-info-card">
+              <h3 class="aistudio-program-title">AI Hackathon</h3>
+              <p class="aistudio-program-desc">
+                A monthly intensive where MSME teams tackle real business challenges using AI tools, racing to build, test, and present working solutions. The best implementations get featured and mentored for deployment.
+              </p>
+            </div>
+          </article>
+          <div class="mp-screen mp-screen-three" data-screen="2">
+            <div class="mp-program-visual">
+              <img width="1347" height="841" decoding="async"
+                src="../../assets/images/tech-pe-charcha.jpg"
+                alt="Tech Pe Charcha – entrepreneurs and AI practitioners in conversation at an MCCIA roundtable"
+                loading="lazy"
+              >
+            </div>
+          </div>
+          <article class="mp-screen mp-screen-four" data-screen="3">
+            <div class="mp-info-card">
+              <h3 class="aistudio-program-title">Tech Pe Charcha</h3>
+              <p class="aistudio-program-desc">
+                An insightful monthly roundtable where entrepreneurs, professionals, and AI practitioners come together to share experiences, explore new tools, and discuss practical AI adoption challenges in local business contexts.
+              </p>
+            </div>
+          </article>
+        </div>
+    </section>
+
+    <!-- 5.7 FEATURED STORIES (6 MSME Cards with Filter Chips) -->
+    <section class="aistudio-section" id="sec-stories" aria-labelledby="aistudio-stories-heading">
+      <div class="aistudio-container">
+        <div class="aistudio-section-header">
+          <span class="aistudio-section-label">Featured Stories</span>
+          <h2 id="aistudio-stories-heading" class="aistudio-section-title">MSME AI Champions in Action</h2>
+          <p class="aistudio-section-intro">
+            A clean, high-impact selection of real success stories documenting tools adopted and practical time and cost savings:
+          </p>
+        </div>
+
+        <!-- 6. Featured Stories Filter Chips -->
+        <div class="aistudio-stories-filter" role="group" aria-label="Filter stories by location">
+          <button type="button" class="aistudio-filter-btn aistudio-filter-active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="aistudio-filter-btn" data-filter="pune" aria-pressed="false">Pune</button>
+          <button type="button" class="aistudio-filter-btn" data-filter="ahilyanagar" aria-pressed="false">Ahilyanagar</button>
+          <button type="button" class="aistudio-filter-btn" data-filter="jalna" aria-pressed="false">Jalna</button>
+        </div>
+
+        <div class="aistudio-stories-grid" id="aistudio-stories-grid">
+          <!-- Story 1 -->
+          <div class="aistudio-card aistudio-story-card aistudio-reveal" data-city="ahilyanagar">
+            <div class="aistudio-story-header">
+              <div class="aistudio-story-meta">
+                <span class="aistudio-story-sector">Retail &amp; Skincare</span>
+                <span class="aistudio-story-city">Ahilyanagar</span>
+              </div>
+              <h3 class="aistudio-story-business">Ansh Creations</h3>
+              <p class="aistudio-story-founder">Founder: Aarti Joshi</p>
+            </div>
+            <div class="aistudio-story-quote-box">
+              <p class="aistudio-story-quote">
+                "Used DeepSeek to analyze customer reviews, discovering a huge demand for specialized formulations. This shift improved product alignment by 30% and cut branding research from a full day to under 2 hours."
+              </p>
+            </div>
+            <div class="aistudio-story-tools">
+              <span class="aistudio-story-tools-label">Adopted Tools:</span>
+              <div class="aistudio-chips-group">
+                <span class="aistudio-chip">ChatGPT</span>
+                <span class="aistudio-chip">DeepSeek</span>
+                <span class="aistudio-chip">Meta AI</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Story 2 -->
+          <div class="aistudio-card aistudio-story-card aistudio-reveal" data-city="ahilyanagar">
+            <div class="aistudio-story-header">
+              <div class="aistudio-story-meta">
+                <span class="aistudio-story-sector">Bakery &amp; Food</span>
+                <span class="aistudio-story-city">Ahilyanagar</span>
+              </div>
+              <h3 class="aistudio-story-business">Unibakes</h3>
+              <p class="aistudio-story-founder">Founder: Aaswari Natu</p>
+            </div>
+            <div class="aistudio-story-quote-box">
+              <p class="aistudio-story-quote">
+                "Launched targeted social marketing for millet biscuits using ChatGPT, doubling order conversion rates from 20% to 50% while automated billing freed up hours of manual entry."
+              </p>
+            </div>
+            <div class="aistudio-story-tools">
+              <span class="aistudio-story-tools-label">Adopted Tools:</span>
+              <div class="aistudio-chips-group">
+                <span class="aistudio-chip">ChatGPT</span>
+                <span class="aistudio-chip">Aaryak Invoicing</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Story 3 -->
+          <div class="aistudio-card aistudio-story-card aistudio-reveal" data-city="pune">
+            <div class="aistudio-story-header">
+              <div class="aistudio-story-meta">
+                <span class="aistudio-story-sector">Handmade Crafts</span>
+                <span class="aistudio-story-city">Pune</span>
+              </div>
+              <h3 class="aistudio-story-business">Sutra-Shilpa</h3>
+              <p class="aistudio-story-founder">Founder: Shalmali Bapat</p>
+            </div>
+            <div class="aistudio-story-quote-box">
+              <p class="aistudio-story-quote">
+                "Brought marketing and visual design completely in-house using ChatGPT and Canva. Saved INR 15,000-20,000 monthly in agency outsourcing costs by creating targeted ad copy in 30 minutes."
+              </p>
+            </div>
+            <div class="aistudio-story-tools">
+              <span class="aistudio-story-tools-label">Adopted Tools:</span>
+              <div class="aistudio-chips-group">
+                <span class="aistudio-chip">ChatGPT</span>
+                <span class="aistudio-chip">Canva AI</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Story 4 -->
+          <div class="aistudio-card aistudio-story-card aistudio-reveal" data-city="pune">
+            <div class="aistudio-story-header">
+              <div class="aistudio-story-meta">
+                <span class="aistudio-story-sector">Technical Services</span>
+                <span class="aistudio-story-city">Pune</span>
+              </div>
+              <h3 class="aistudio-story-business">VRF Aircon Pvt Ltd</h3>
+              <p class="aistudio-story-founder">Founder: Krushna Jadhav</p>
+            </div>
+            <div class="aistudio-story-quote-box">
+              <p class="aistudio-story-quote">
+                "Drafts technical client correspondence and professional reports in 15 minutes instead of 1 hour. Also uses ChatGPT prompts to run initial electrical load estimations."
+              </p>
+            </div>
+            <div class="aistudio-story-tools">
+              <span class="aistudio-story-tools-label">Adopted Tools:</span>
+              <div class="aistudio-chips-group">
+                <span class="aistudio-chip">ChatGPT</span>
+                <span class="aistudio-chip">Excel Macros</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Story 5 -->
+          <div class="aistudio-card aistudio-story-card aistudio-reveal" data-city="pune">
+            <div class="aistudio-story-header">
+              <div class="aistudio-story-meta">
+                <span class="aistudio-story-sector">Legal Services</span>
+                <span class="aistudio-story-city">Pune</span>
+              </div>
+              <h3 class="aistudio-story-business">Adv. Prachi Sonawane</h3>
+              <p class="aistudio-story-founder">Founder: Prachi Sonawane</p>
+            </div>
+            <div class="aistudio-story-quote-box">
+              <p class="aistudio-story-quote">
+                "Leverages MikeLegal to cut trademark conflict research from days to 45 minutes. Feed agreements templates into ChatGPT to generate accurate legal draft frames in minutes."
+              </p>
+            </div>
+            <div class="aistudio-story-tools">
+              <span class="aistudio-story-tools-label">Adopted Tools:</span>
+              <div class="aistudio-chips-group">
+                <span class="aistudio-chip">ChatGPT</span>
+                <span class="aistudio-chip">MikeLegal</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Story 6 -->
+          <div class="aistudio-card aistudio-story-card aistudio-reveal" data-city="jalna">
+            <div class="aistudio-story-header">
+              <div class="aistudio-story-meta">
+                <span class="aistudio-story-sector">Agri-business</span>
+                <span class="aistudio-story-city">Jalna</span>
+              </div>
+              <h3 class="aistudio-story-business">Krushisangam Agro</h3>
+              <p class="aistudio-story-founder">Founder: Ajit Khedkar</p>
+            </div>
+            <div class="aistudio-story-quote-box">
+              <p class="aistudio-story-quote">
+                "Overcame traditional farming skepticism following the boot camp. Now queries WhatsApp-enabled Meta AI for crop diagnostics, agricultural tool pricing, and buyer messages."
+              </p>
+            </div>
+            <div class="aistudio-story-tools">
+              <span class="aistudio-story-tools-label">Adopted Tools:</span>
+              <div class="aistudio-chips-group">
+                <span class="aistudio-chip">Meta AI</span>
+                <span class="aistudio-chip">WhatsApp</span>
+              </div>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.9 FAQ ACCORDION -->
+    <section class="aistudio-section" id="sec-faq" aria-labelledby="aistudio-faq-heading">
+      <div class="aistudio-container">
+        <div class="aistudio-section-header">
+          <span class="aistudio-section-label">Got Questions?</span>
+          <h2 id="aistudio-faq-heading" class="aistudio-section-title">Frequently Asked Questions</h2>
+          <p class="aistudio-section-intro">
+            Everything you need to know about AI and how MCCIA Applied AI Studio can help your business.
+          </p>
+        </div>
+
+        <div class="aistudio-faq-accordion">
+          <!-- FAQ 1 (Deep link: #faq-1) -->
+          <div class="aistudio-faq-item aistudio-reveal" id="faq-1">
+            <button 
+              class="aistudio-faq-trigger" 
+              id="faq-btn-1" 
+              aria-expanded="false" 
+              aria-controls="faq-panel-1" 
+              type="button">
+              <span>What is AI and how can it help my business?</span>
+              <span class="aistudio-faq-icon" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </span>
+            </button>
+            <div 
+              class="aistudio-faq-content" 
+              id="faq-panel-1" 
+              role="region" 
+              aria-labelledby="faq-btn-1">
+              <p class="aistudio-faq-answer">
+                AI acts like a highly capable digital team member, handling routine tasks like data entry and invoicing, identifying patterns in your data, personalizing customer experiences, and sparking innovation without ever getting tired.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 2 (Deep link: #faq-2) -->
+          <div class="aistudio-faq-item aistudio-reveal" id="faq-2">
+            <button 
+              class="aistudio-faq-trigger" 
+              id="faq-btn-2" 
+              aria-expanded="false" 
+              aria-controls="faq-panel-2" 
+              type="button">
+              <span>Can small businesses also implement AI?</span>
+              <span class="aistudio-faq-icon" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </span>
+            </button>
+            <div 
+              class="aistudio-faq-content" 
+              id="faq-panel-2" 
+              role="region" 
+              aria-labelledby="faq-btn-2">
+              <p class="aistudio-faq-answer">
+                Absolutely. Most modern AI tools are cloud-based and subscription-based with no heavy upfront investment. Start with one pain point (emails, social media, or customer follow-ups) and scale gradually from there.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 3 (Deep link: #faq-3) -->
+          <div class="aistudio-faq-item aistudio-reveal" id="faq-3">
+            <button 
+              class="aistudio-faq-trigger" 
+              id="faq-btn-3" 
+              aria-expanded="false" 
+              aria-controls="faq-panel-3" 
+              type="button">
+              <span>How do I pick the right first AI project?</span>
+              <span class="aistudio-faq-icon" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </span>
+            </button>
+            <div 
+              class="aistudio-faq-content" 
+              id="faq-panel-3" 
+              role="region" 
+              aria-labelledby="faq-btn-3">
+              <p class="aistudio-faq-answer">
+                Choose something small, repetitive, and easy to measure. Quick wins include automating meeting notes (1-2 days, free) or email drafting (1-3 days, low cost). Start simple, prove value, then expand.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 4 (Deep link: #faq-4) -->
+          <div class="aistudio-faq-item aistudio-reveal" id="faq-4">
+            <button 
+              class="aistudio-faq-trigger" 
+              id="faq-btn-4" 
+              aria-expanded="false" 
+              aria-controls="faq-panel-4" 
+              type="button">
+              <span>How can AI improve customer service?</span>
+              <span class="aistudio-faq-icon" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </span>
+            </button>
+            <div 
+              class="aistudio-faq-content" 
+              id="faq-panel-4" 
+              role="region" 
+              aria-labelledby="faq-btn-4">
+              <p class="aistudio-faq-answer">
+                AI chatbots provide instant 24/7 responses, auto-route complex issues to the right team, and detect customer frustration early, making service faster, more consistent, and more responsive.
+              </p>
+            </div>
+          </div>
+
+          <!-- FAQ 5 (Deep link: #faq-5) -->
+          <div class="aistudio-faq-item aistudio-reveal" id="faq-5">
+            <button 
+              class="aistudio-faq-trigger" 
+              id="faq-btn-5" 
+              aria-expanded="false" 
+              aria-controls="faq-panel-5" 
+              type="button">
+              <span>What are the main risks of AI I should plan for?</span>
+              <span class="aistudio-faq-icon" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </span>
+            </button>
+            <div 
+              class="aistudio-faq-content" 
+              id="faq-panel-5" 
+              role="region" 
+              aria-labelledby="faq-btn-5">
+              <p class="aistudio-faq-answer">
+                AI can generate confidently wrong information, inherit data biases, and experience downtime. Always keep human oversight in place, especially for legal, financial, or regulatory decisions.
+              </p>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5.10 CLOSING CTA BAND (Full-width edge-to-edge) -->
+    <section class="aistudio-section aistudio-cta-section" id="sec-cta" aria-labelledby="aistudio-cta-heading">
+      <div class="aistudio-container">
+        <div class="aistudio-cta-box" style="width: 100% !important; margin: 0 !important; padding: 0 !important; background: transparent !important; border-radius: 0 !important; box-shadow: none !important; border: none !important; overflow: visible !important;">
+          <div class="aistudio-cta-inner-layout">
+            <div class="aistudio-cta-content">
+            <h2 id="aistudio-cta-heading" class="aistudio-cta-title">
+              Ready to Put AI to Work for Your Business?
+            </h2>
+            <p class="aistudio-cta-desc">
+              Over 1700+ Pune businesses have already taken the first step. Whether you're just curious about AI or ready to build something, the MCCIA AI Experience Studio is here to help.
+            </p>
+            <div class="aistudio-cta-buttons">
+              <!-- Book Your Free Consultation -->
+              <a 
+                href="https://mccia-connect.vercel.app/book/ai-consultation" 
+                class="aistudio-btn aistudio-btn-light" 
+                target="_blank" 
+                rel="noopener noreferrer">
+                Book Your Free Consultation
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+              <!-- Speak to Our Team (mailto:aistudio@mcciapune.com) -->
+              <a 
+                href="mailto:aistudio@mcciapune.com" 
+                class="aistudio-btn aistudio-btn-ghost-light">
+                Speak to Our Team
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </a>
+            </div>
+            <!-- Contact line with Copy Email Helper -->
+            <p class="aistudio-cta-contact-line">
+              For More Details Contact: 
+              <a href="mailto:aistudio@mcciapune.com" class="aistudio-cta-contact-link" id="aistudio-contact-email-link">
+                aistudio@mcciapune.com
+              </a>
+              <button type="button" class="aistudio-copy-email-btn" id="aistudio-copy-email-btn" aria-label="Copy email address to clipboard" title="Copy email address">
+                <svg class="aistudio-copy-icon-svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <svg class="aistudio-check-icon-svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display: none;">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                <span class="aistudio-copy-btn-text">Copy</span>
+              </button>
+            </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Floating Connect with Us form -->
+  <div class="aistudio-contact-widget" id="aistudio-contact-widget">
+    <button type="button" class="aistudio-floating-connect-btn" id="aistudio-contact-launcher" aria-expanded="false" aria-controls="aistudio-contact-panel">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M20 11.5a8.2 8.2 0 0 1-8.2 8.2H5l-2 1.5v-6.8a8.2 8.2 0 1 1 17-2.9Z"></path>
+        <path d="M8 10h8M8 14h5"></path>
+      </svg>
+      <span>Connect with Us</span>
+    </button>
+    <section class="aistudio-contact-panel" id="aistudio-contact-panel" aria-label="MCCIA contact form" aria-hidden="true">
+      <header class="aistudio-contact-panel-head"><strong>MCCIA</strong><button type="button" id="aistudio-contact-close" aria-label="Close">×</button></header>
+      <div class="aistudio-contact-panel-body">
+        <p>We’d be happy to connect. Share a few details and our team will get back to you.</p>
+        <form action="https://mcciapune.com/api/contact" method="post" id="aistudio-contact-form">
+          <label>Person name <span>*</span><input name="personName" autocomplete="name" placeholder="Your full name" required maxlength="120"></label>
+          <label>Company name <span>*</span><input name="companyName" autocomplete="organization" placeholder="Company or organisation" required maxlength="160"></label>
+          <label>Phone number <span>*</span><input name="phone" type="tel" autocomplete="tel" placeholder="e.g. +91 98765 43210" required minlength="7" maxlength="20" pattern="[+()0-9 .\-]{7,20}"></label>
+          <label>Domain <em>(optional)</em><select name="domain"><option value="">Select a domain</option><option>Business Setup</option><option>GST &amp; Taxation</option><option>Finance</option><option>Government Schemes</option><option>GeM</option><option>Marketing &amp; Branding</option><option>Import &amp; Export</option><option>AI Consultation</option><option>Project Proposal &amp; DPR</option></select></label>
+          <div class="aistudio-contact-two-col"><label>Preferred date <span>*</span><input name="meetingDate" type="date" required></label><label>Preferred time <span>*</span><select name="meetingTime" required><option value="">Select time</option><option>09:00</option><option>09:30</option><option>10:00</option><option>10:30</option><option>11:00</option><option>11:30</option><option>12:00</option><option>12:30</option><option>13:00</option><option>13:30</option><option>14:00</option><option>14:30</option><option>15:00</option><option>15:30</option><option>16:00</option><option>16:30</option><option>17:00</option><option>17:30</option><option>18:00</option></select></label></div>
+          <label>Concern <em>(optional)</em><textarea name="concern" placeholder="What would you like to discuss?" maxlength="1000"></textarea></label>
+          <button type="submit">Send</button><small>Your details will be used by MCCIA to respond to your enquiry.</small>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <!-- 2. Back-to-Top Button (Appears after 600px scroll, sits above Connect with Us button) -->
+  <button type="button" class="aistudio-back-to-top" id="aistudio-back-to-top" aria-label="Back to top" title="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Small Toast notification for Copy Email -->
+  <div id="aistudio-toast" class="aistudio-toast" role="status" aria-live="polite">Email copied</div>
+
+  <!-- PREVIEW-ONLY START -->
+  <footer class="aistudio-mf" role="contentinfo">
+    <div class="aistudio-mf-bar" aria-hidden="true"></div>
+    <div class="aistudio-mf-inner">
+      <div class="aistudio-mf-brand">
+        <img width="529" height="136" decoding="async" src="../../assets/images/mccia-logo-transparent.png" alt="MCCIA">
+        <p>Mahratta Chamber of Commerce,<br>Industries and Agriculture</p>
+      </div>
+      <div class="aistudio-mf-center">
+        <address>5TH Floor, 505/506 A/B Wing, MCCIA Trade Tower,<br>403 - A, Senapati Bapat Road, Pune, Maharashtra, 411016</address>
+        <p class="aistudio-mf-contact"><a href="tel:+912025709000">+91 20 2570 9000</a><a href="mailto:info@mcciapune.com">info@mcciapune.com</a></p>
+        <p class="aistudio-mf-legal"><a href="https://mcciapune.com/media/printmedia/MCCIA_Terms_of_Use.pdf" target="_blank" rel="noopener">Terms of Use</a><a href="https://mcciapune.com/media/printmedia/MCCIA_Privacy_Policy.pdf" target="_blank" rel="noopener">Privacy Policy</a></p>
+        <p class="aistudio-mf-copy">Copyright &copy; MCCIA 2026. All rights reserved.</p>
+        <p class="aistudio-mf-copy">Managed by Pixaflip Technologies Pune</p>
+      </div>
+      <div class="aistudio-mf-social">
+        <h3>Stay Connected</h3>
+        <div class="aistudio-mf-icons">
+          <a href="https://twitter.com/MCCIA_Pune" target="_blank" rel="noopener" class="aistudio-mf-icon mf-tw" aria-label="MCCIA on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg></a>
+          <a href="https://www.youtube.com/punemccia" target="_blank" rel="noopener" class="aistudio-mf-icon mf-yt" aria-label="MCCIA on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+          <a href="https://www.facebook.com/punemccia" target="_blank" rel="noopener" class="aistudio-mf-icon mf-fb" aria-label="MCCIA on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+          <a href="https://www.linkedin.com/company/mcciapune/" target="_blank" rel="noopener" class="aistudio-mf-icon mf-li" aria-label="MCCIA on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.738-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+          <a href="https://www.instagram.com/mccia.pune/" target="_blank" rel="noopener" class="aistudio-mf-icon mf-ig" aria-label="MCCIA on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+          <a href="https://api.whatsapp.com/send?phone=0918806109000" target="_blank" rel="noopener" class="aistudio-mf-icon mf-wa" aria-label="MCCIA on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- PREVIEW-ONLY END -->
+
+<script>
+  /* =====================================================================
+     Hero stats strip.
+     • Edit the STATS array to add / remove / reorder stats.
+     • Default is the marquee. Set data-mode="static" on #aistudio-stats to try a single centred row
+       (only used on screens wider than 1280px AND only if all 8 stats fit on one line; otherwise the marquee is used).
+     • Colours, speed and spacing: CSS variables on .aistudio-stats-strip.
+     ===================================================================== */
+  (function () {
+    var STATS = [
+      { value: 54.9, decimals: 1, suffix: '%', label: 'Efficiency Increases' },
+      { value: 66.7, decimals: 1, suffix: '%', label: 'Productivity Gains' },
+      { value: 26.5, decimals: 1, suffix: '%', label: 'Outsourcing Savings' },
+      { value: 42.2, decimals: 1, suffix: '%', label: 'Response Speedup' },
+      { value: 12,   decimals: 0, suffix: '+', label: 'Districts Covered' },
+      { value: 100,  decimals: 0, suffix: '+', label: 'AI Applications Built' },
+      { value: 1700, decimals: 0, suffix: '+', label: 'MSMEs Sensitized' },
+      { value: 1115, decimals: 0, suffix: '+', label: 'Total Participants' }
+    ];
+
+    var root = document.getElementById('aistudio-stats');
+    if (!root) return;
+    var wantStatic = root.getAttribute('data-mode') === 'static';
+    var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function format(item, v) {
+      return v.toLocaleString('en-IN', { minimumFractionDigits: item.decimals, maximumFractionDigits: item.decimals }) + item.suffix;
+    }
+    function list(hidden) {
+      return '<ul class="aistudio-stat-list"' + (hidden ? ' aria-hidden="true"' : '') + '>' + STATS.map(function (s, i) {
+        return '<li class="aistudio-stat"><span class="aistudio-stat-value" data-i="' + i + '">' + format(s, s.value) + '</span>' +
+               '<span class="aistudio-stat-label">' + s.label + '</span></li>';
+      }).join('') + '</ul>';
+    }
+
+    var track;
+    function render(staticMode) {
+      root.classList.toggle('is-static', staticMode);
+      root.innerHTML = '<span class="aistudio-stats-live" aria-hidden="true"></span>' +
+        '<div class="aistudio-stats-viewport"><div class="aistudio-stat-track">' +
+        list(false) + (staticMode || reduced ? '' : list(true)) + '</div></div>';
+      track = root.querySelector('.aistudio-stat-track');
+    }
+    // seamless loop: shift by exactly the width of one copy of the list
+    function measure() {
+      var first = root.querySelector('.aistudio-stat-list');
+      if (track && first) track.style.setProperty('--shift', (-first.getBoundingClientRect().width) + 'px');
+    }
+
+    root.setAttribute('role', 'group');
+    root.setAttribute('aria-label', 'Programme impact statistics');
+
+    var staticOk = false;
+    if (wantStatic && window.innerWidth > 1280) {
+      render(true);
+      var row = root.querySelector('.aistudio-stat-list');
+      staticOk = row.scrollWidth <= root.clientWidth - 8;   // all 8 on one line?
+    }
+    if (!staticOk) { render(false); measure(); }
+
+    if (staticOk && !reduced && 'IntersectionObserver' in window) {
+      var values = root.querySelectorAll('.aistudio-stat-value');
+      values.forEach(function (el, i) { el.textContent = format(STATS[i], 0); });
+      new IntersectionObserver(function (entries, obs) {
+        if (!entries[0].isIntersecting) return;
+        obs.disconnect();
+        var t0 = performance.now();
+        (function tick(now) {
+          var p = Math.min((now - t0) / 1800, 1), e = 1 - Math.pow(1 - p, 3);
+          values.forEach(function (el, i) { el.textContent = format(STATS[i], STATS[i].value * e); });
+          if (p < 1) requestAnimationFrame(tick);
+        })(t0);
+      }, { threshold: 0.25 }).observe(root);
+    }
+
+    // don't animate while the strip is scrolled out of view
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        root.classList.toggle('is-offscreen', !entries[entries.length - 1].isIntersecting);
+      }, { rootMargin: '80px' }).observe(root);
+    }
+
+    if (!staticOk) {
+      window.addEventListener('resize', measure, { passive: true });
+      window.addEventListener('load', measure);
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
+    }
+  })();
+</script>
+</body>
+</html>

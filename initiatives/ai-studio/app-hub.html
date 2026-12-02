@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App Hub | MCCIA Applied AI Studio</title>
+  <meta name="description" content="The hub of ready-to-use applications MCCIA provides to MSMEs.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="MCCIA Applied AI Studio | Pune">
+  <meta property="og:description" content="Dedicated resource for MSMEs ready to go beyond AI buzzwords and build custom AI applications.">
+  <meta property="og:type" content="website">
+
+  <!-- Scoped Stylesheet with cache-buster -->
+  <link rel="stylesheet" href="../../assets/css/aistudio.20261202-31.css">
+
+  <!-- Classic script with defer (No ES modules, works directly from disk) -->
+  <script defer src="../../assets/js/aistudio.js?v=20261211"></script>
+</head>
+<body>
+
+  <!-- 1. Scroll Progress Bar (3px blue at top of page) -->
+  <div id="aistudio-scroll-progress" class="aistudio-scroll-progress-bar" aria-hidden="true"></div>
+
+  <!-- PREVIEW-ONLY START -->
+  <div class="aistudio-preview-banner" role="complementary" aria-label="Standalone Preview Notification">
+    <span>Standalone Preview Mode &bull; Nav &amp; Footer mimic live mcciapune.com</span>
+  </div>
+
+  <header class="aistudio-preview-header" id="aistudio-preview-header" role="banner">
+    <div class="aistudio-preview-header-container">
+      <a href="https://mcciapune.com/" class="aistudio-preview-logo" aria-label="MCCIA Home">
+        <img width="529" height="136" decoding="async" fetchpriority="high" class="aistudio-mccia-logo" src="../../assets/images/mccia-logo-transparent.png" alt="MCCIA">
+      </a>
+
+      <!-- Mobile Hamburger Toggle -->
+      <button class="aistudio-preview-nav-toggle" id="aistudio-preview-nav-toggle" aria-expanded="false" aria-controls="aistudio-preview-nav" aria-label="Toggle Navigation Menu" type="button">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="aistudio-preview-nav" id="aistudio-preview-nav" aria-label="Main Navigation">
+        <ul class="aistudio-preview-nav-list">
+          <li class="aistudio-preview-nav-item">
+            <a href="https://mcciapune.com/memberships/membership-landing-page/" class="aistudio-preview-nav-link" target="_blank" rel="noopener">MEMBERSHIP</a>
+          </li>
+          <li class="aistudio-preview-nav-item">
+            <a href="https://mcciapune.com/events/events-landing-page/" class="aistudio-preview-nav-link" target="_blank" rel="noopener">EVENTS</a>
+          </li>
+          <li class="aistudio-preview-nav-item aistudio-preview-dropdown">
+            <button class="aistudio-preview-dropdown-btn" id="aistudio-dropdown-services" aria-haspopup="true" aria-expanded="false" type="button">
+              SERVICES
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <ul class="aistudio-preview-dropdown-menu" aria-labelledby="aistudio-dropdown-services">
+              <li><a href="https://mcciapune.com/services/advisory/" target="_blank" rel="noopener">Advisory</a></li>
+              <li><a href="https://mcciapune.com/services/book-a-hall/" target="_blank" rel="noopener">Book a Hall</a></li>
+              <li><a href="https://mcciapune.com/services/members-lounge-booking/" target="_blank" rel="noopener">Members Lounge Booking</a></li>
+              <li><a href="https://mcciapune.com/services/studio-booking/" target="_blank" rel="noopener">Studio Booking</a></li>
+              <li><a href="https://mcciapune.com/services/certificate-of-origin/" target="_blank" rel="noopener">Certificate of Origin</a></li>
+              <li><a href="https://mcciapune.com/services/visa-recommendation/" target="_blank" rel="noopener">Visa Recommendation</a></li>
+              <li><a href="https://mcciapune.com/services/library/" target="_blank" rel="noopener">Library</a></li>
+              <li><a href="https://mcciapune.com/services/agri-export-facilitation-center/" target="_blank" rel="noopener">Agri Export Facilitation Center</a></li>
+              <li><a href="https://mcciapune.com/services/sustainability-desk/" target="_blank" rel="noopener">Sustainability Desk</a></li>
+              <li><a href="https://mcciapune.com/services/visitor/" target="_blank" rel="noopener">Visitor</a></li>
+            </ul>
+          </li>
+          <li class="aistudio-preview-nav-item aistudio-preview-dropdown aistudio-preview-nav-active">
+            <button class="aistudio-preview-dropdown-btn" id="aistudio-dropdown-initiatives" aria-haspopup="true" aria-expanded="false" type="button">
+              INITIATIVES
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <ul class="aistudio-preview-dropdown-menu aistudio-preview-dropdown-menu-wide" aria-labelledby="aistudio-dropdown-initiatives">
+              <li><a href="https://mcciapune.com/initiatives/auto-cluster/" target="_blank" rel="noopener">Auto Cluster</a></li>
+              <li><a href="https://mcciapune.com/initiatives/msme-helpline/" target="_blank" rel="noopener">MSME Helpline</a></li>
+              <li><a href="https://mcciapune.com/initiatives/electronics-cluster/" target="_blank" rel="noopener">Electronics Cluster</a></li>
+              <li><a href="https://mcciapune.com/initiatives/digital-directory/" target="_blank" rel="noopener">Digital Directory</a></li>
+              <li><a href="https://mcciapune.com/initiatives/manufacturing-lean-transfer/" target="_blank" rel="noopener">Mfg. Lean Transfer</a></li>
+              <li><a href="https://mcciapune.com/initiatives/cewe/" target="_blank" rel="noopener">CEWE</a></li>
+              <li><a href="https://mcciapune.com/initiatives/technology-transfer/" target="_blank" rel="noopener">Technology Transfer</a></li>
+              <li><a href="https://mcciapune.com/initiatives/pibs/" target="_blank" rel="noopener">PIBS 2027</a></li>
+              <li><a href="https://mcciapune.com/initiatives/awards/" target="_blank" rel="noopener">Awards</a></li>
+              <li><a href="https://mcciapune.com/initiatives/expo/" target="_blank" rel="noopener">Expo <span aria-hidden="true">›</span></a></li>
+              <li><a href="https://mcciapune.com/initiatives/ppcr/" target="_blank" rel="noopener">PPCR</a></li>
+              <li><a href="https://mcciapune.com/initiatives/gcc/" target="_blank" rel="noopener">GCC</a></li>
+              <li><a href="https://mcciapune.com/initiatives/urban-data-observatory/" target="_blank" rel="noopener">Urban Data Observatory</a></li>
+              <li><a href="https://mcciapune.com/initiatives/fellowship-program/" target="_blank" rel="noopener">Fellowship Program</a></li>
+              <li><a href="https://mcciapune.com/initiatives/pune-afc/" target="_blank" rel="noopener">Pune AFC</a></li>
+              <li>
+                <a href="/initiatives/ai-studio/" class="aistudio-preview-highlighted" aria-current="page">
+                  <span class="aistudio-preview-highlight-dot"></span>
+                  AI STUDIO
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="aistudio-preview-nav-item aistudio-preview-dropdown">
+            <button class="aistudio-preview-dropdown-btn" id="aistudio-dropdown-media" aria-haspopup="true" aria-expanded="false" type="button">
+              MEDIA
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <ul class="aistudio-preview-dropdown-menu" aria-labelledby="aistudio-dropdown-media">
+              <li><a href="https://mcciapune.com/media/blog/" target="_blank" rel="noopener">MCCIA Blog</a></li>
+              <li><a href="https://mcciapune.com/media/sampada/" target="_blank" rel="noopener">Sampada</a></li>
+              <li><a href="https://mcciapune.com/media/annual-report/" target="_blank" rel="noopener">Annual Report</a></li>
+              <li><a href="https://mcciapune.com/media/publications/" target="_blank" rel="noopener">Publications</a></li>
+              <li><a href="https://mcciapune.com/media/government-updates/" target="_blank" rel="noopener">Government Updates</a></li>
+            </ul>
+          </li>
+          <li class="aistudio-preview-nav-item aistudio-preview-dropdown">
+            <button class="aistudio-preview-dropdown-btn" id="aistudio-dropdown-about" aria-haspopup="true" aria-expanded="false" type="button">
+              ABOUT US
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </button>
+            <ul class="aistudio-preview-dropdown-menu" aria-labelledby="aistudio-dropdown-about">
+              <li><a href="https://mcciapune.com/about-us/overview/" target="_blank" rel="noopener">About MCCIA</a></li>
+              <li><a href="https://mcciapune.com/about-us/vision-and-mission/" target="_blank" rel="noopener">Vision and Mission</a></li>
+              <li><a href="https://mcciapune.com/about-us/executive-board/" target="_blank" rel="noopener">Executive Board</a></li>
+              <li><a href="https://mcciapune.com/about-us/executive-committee/" target="_blank" rel="noopener">Executive Committee</a></li>
+              <li><a href="https://mcciapune.com/about-us/committees/" target="_blank" rel="noopener">Committees <span aria-hidden="true">›</span></a></li>
+              <li><a href="https://mcciapune.com/about-us/our-team/" target="_blank" rel="noopener">Our Team</a></li>
+              <li><a href="https://mcciapune.com/about-us/past-president/" target="_blank" rel="noopener">Past President</a></li>
+              <li><a href="https://mcciapune.com/about-us/contact-us/" target="_blank" rel="noopener">Contact Us</a></li>
+              <li><a href="https://mcciapune.com/about-us/career/" target="_blank" rel="noopener">Career</a></li>
+            </ul>
+          </li>
+        </ul>
+        <div class="aistudio-preview-nav-actions">
+          <a href="https://mcciapune.com/" class="aistudio-preview-login-btn" target="_blank" rel="noopener">LOGIN</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <!-- Mobile Drawer Overlay -->
+  <div class="aistudio-preview-nav-overlay" id="aistudio-preview-nav-overlay" aria-hidden="true"></div>
+  <!-- PREVIEW-ONLY END -->
+
+  <main id="ai-studio">
+    <script src="../../assets/js/aistudio-summary.js?v=20261206"></script>
+    <script src="../../assets/js/aistudio-erp-pricing.js?v=20261210"></script>
+    <section class="aistudio-section aistudio-ep-section" id="sec-pricing" aria-labelledby="aistudio-pricing-heading">
+      <div id="aistudio-pricing-root"></div>
+    </section>
+    <script>
+      /* =====================================================================
+         PRICING_CONFIG: edit all text, prices and links for this page here (no markup changes needed).
+         Anything in [BRACKETS] is a placeholder that still needs a real value.
+         ===================================================================== */
+      var PRICING_CONFIG = {
+        backLink: { label: '\u2190 Back to Applications for MSMEs', href: 'index.html#sec-apps' },
+        header: {
+          eyebrow: 'MEMBER BENEFIT',
+          heading: 'MCCIA App Hub: 6+ apps, one sign-in',
+          subtext: 'See what similar software costs, and what you pay as an MCCIA member.'
+        },
+        toggle: { label: 'Compare for a team of', optionTemplate: '{N} users', sizes: [5, 10, 25, 50], defaultSize: 10 },
+        /* annual cost of the other providers for each team size (\u20b91,250 x users x 12), with the matching summary-box figures */
+        sizes: {
+          5: {
+            total: '\u20b975,000',
+            summary: {
+              rows: [
+                { label: 'All-in-one suite', amount: '\u20b975,000 per year' }
+              ],
+              total: '\u20b975,000',
+              extra: 'Over 3 years: \u20b92,25,000'
+            }
+          },
+          10: {
+            total: '\u20b91,50,000',
+            summary: {
+              rows: [
+                { label: 'All-in-one suite', amount: '\u20b91,50,000 per year' }
+              ],
+              total: '\u20b91,50,000',
+              extra: 'Over 3 years: \u20b94,50,000'
+            }
+          },
+          25: {
+            total: '\u20b93,75,000',
+            summary: {
+              rows: [
+                { label: 'All-in-one suite', amount: '\u20b93,75,000 per year' }
+              ],
+              total: '\u20b93,75,000',
+              extra: 'Over 3 years: \u20b911,25,000'
+            }
+          },
+          50: {
+            total: '\u20b97,50,000',
+            summary: {
+              rows: [
+                { label: 'All-in-one suite', amount: '\u20b97,50,000 per year' }
+              ],
+              total: '\u20b97,50,000',
+              extra: 'Over 3 years: \u20b922,50,000'
+            }
+          }
+        },
+        member: {
+          name: 'MCCIA Member Access',
+          badge: 'For MCCIA members',
+          price: '\u20b90',
+          unit: 'per year, any number of users',
+          desc: 'Free for members. No licence or per-user fees.',
+          button: { label: 'Book a Demo', href: '[PLACEHOLDER_URL]' },
+          featuresLabel: "WHAT'S INCLUDED",
+          lead: 'Everything you need, in one place.',
+          features: [
+            '6+ business apps, one sign-in',
+            'Unlimited users at no extra cost',
+            'Your own database: your data stays yours',
+            '10 hours of hands-on deployment support',
+            'Ongoing support: book a session anytime',
+            'Customisation That Works Around Your Business'
+          ]
+        },
+        other: {
+          name: 'Other Service Providers',
+          from: 'from',
+          unit: '{N} users, per year, before GST',
+          desc: '\u20b91,250 per employee / month, billed annually. All-in-one business suite.',
+          pill: 'Monthly billing: \u20b92,500 per employee / month',
+          featuresLabel: 'WHAT YOU PAY FOR',
+          lead: 'Per-employee pricing, so cost grows with your team.',
+          features: [
+            'All-in-one business suite',
+            'Licence needed for every employee',
+            'Setup and training usually extra'
+          ]
+        },
+        lastChecked: '1/12/2026', /* PLACEHOLDER: confirm the date prices were last checked */
+        footnote: 'Other service providers\' prices are public list prices in INR, billed annually, excluding 18% GST, as last checked on {lastChecked}, calculated for the team size selected above (10 users by default). The suite is priced per employee per month and requires licences for all employees on payroll. Prices change; please verify with each vendor. Licence fees only: implementation, customisation and training are separate. Provider names are withheld; sources are available on request. Feature sets differ.',
+        summary: {
+          left: {
+            title: 'Other Service Providers Total',
+            subtitle: '{N} users, per year, before GST',
+            totalLabel: 'Annual cost'
+          },
+          right: {
+            title: 'MCCIA Member Total',
+            subtitle: 'Unlimited users, per year',
+            rows: [
+              { label: 'MCCIA App Hub, 6+ apps', amount: '\u20b90' }
+            ],
+            totalLabel: 'Annual cost',
+            total: '\u20b90',
+            extra: 'Over 3 years: \u20b90'
+          }
+        }
+      };
+      AistudioErpPricing.mount(document.getElementById('aistudio-pricing-root'), PRICING_CONFIG);
+    </script>
+
+    <section class="aistudio-section aistudio-hubapps" id="sec-hub-apps" aria-labelledby="aistudio-hubapps-title">
+      <div class="aistudio-hubapps-wrap">
+        <header class="aistudio-hubapps-head">
+          <span class="aistudio-ep-eyebrow">WHAT YOU GET</span>
+          <h2 id="aistudio-hubapps-title" class="aistudio-hubapps-title">Apps included with MCCIA App Hub</h2>
+          <p class="aistudio-hubapps-sub">Everything below is part of your member access, with one sign-in.</p>
+        </header>
+        <ul class="aistudio-hubapps-grid" id="aistudio-hubapps-grid"></ul>
+      </div>
+    </section>
+    <script>
+      (function () {
+        var I = {
+          approval: '<circle cx="12" cy="12" r="9"/><path d="M8 12.2l3 3 5-6"/>',
+          clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/>',
+          car: '<path d="M4 16v-4l1.8-4.5h12.4L20 12v4zM4 16v2.5M20 16v2.5M4 12h16"/><circle cx="7.5" cy="14.2" r=".6"/><circle cx="16.5" cy="14.2" r=".6"/>',
+          task: '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3h6v3H9zM9 11h6M9 15h6"/>',
+          admin: '<path d="M4 8h9M17 8h3M4 16h3M11 16h9"/><circle cx="15" cy="8" r="2"/><circle cx="9" cy="16" r="2"/>',
+          send: '<path d="M21 3L10 14M21 3l-6.5 18-4-7.5L3 9.5z"/>',
+          card: '<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="11" r="1.8"/><path d="M6 16c.6-1.6 4.4-1.6 5 0M13.5 10h4.5M13.5 14h3.5"/>',
+          user: '<circle cx="12" cy="8" r="4"/><path d="M4.5 21c0-4 3.4-6.5 7.5-6.5s7.5 2.5 7.5 6.5"/>',
+          crm: '<circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.2 2.7-5.2 6-5.2s6 2 6 5.2"/><circle cx="17" cy="9" r="2.4"/><path d="M16.5 14.8c2.6 0 4.5 1.6 4.5 4.2"/>',
+          wallet: '<rect x="3" y="6" width="18" height="13" rx="2.5"/><path d="M3 10h18"/><circle cx="16.5" cy="14.5" r="1"/>',
+          learn: '<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.2V16c0 1.5 2.7 3 6 3s6-1.500 6-3v-4.8"/>',
+          desk: '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M9 10l2 2 4-4"/>'
+        };
+        var APPS = [
+          ['approval', 'Approval System', 'Raise HR and expense requests and track each one through to approval.'],
+          ['clock', 'Attendance', 'Check in and out, and see your hours, schedule and month at a glance.'],
+          ['task', 'Task Manager', 'Keep projects, documents and reviews in one place.'],
+          ['crm', 'CRM', 'Keep leads, contacts and companies organised.'],
+          ['card', 'Card Scanner', 'Turn business cards into saved contacts instantly.'],
+          ['user', 'Digital Profile Creator', 'Create a shareable digital profile for you and your team.'],
+          ['car', 'Cab Booking', 'Book a company cab in a few taps.'],
+          ['send', 'Dispatch', 'Create and track dispatch slips and invoices.']
+        ];
+        document.getElementById('aistudio-hubapps-grid').innerHTML = APPS.map(function (a, i) {
+          return '<li class="aistudio-hubapps-card t' + (i % 3) + '"><span class="aistudio-hubapps-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + I[a[0]] + '</svg></span><h3>' + a[1] + '</h3><p>' + a[2] + '</p></li>';
+        }).join('');
+      })();
+    </script>
+  </main>
+
+  <!-- PREVIEW-ONLY START -->
+  <footer class="aistudio-mf" role="contentinfo">
+    <div class="aistudio-mf-bar" aria-hidden="true"></div>
+    <div class="aistudio-mf-inner">
+      <div class="aistudio-mf-brand">
+        <img width="529" height="136" decoding="async" src="../../assets/images/mccia-logo-transparent.png" alt="MCCIA">
+        <p>Mahratta Chamber of Commerce,<br>Industries and Agriculture</p>
+      </div>
+      <div class="aistudio-mf-center">
+        <address>5TH Floor, 505/506 A/B Wing, MCCIA Trade Tower,<br>403 - A, Senapati Bapat Road, Pune, Maharashtra, 411016</address>
+        <p class="aistudio-mf-contact"><a href="tel:+912025709000">+91 20 2570 9000</a><a href="mailto:info@mcciapune.com">info@mcciapune.com</a></p>
+        <p class="aistudio-mf-legal"><a href="https://mcciapune.com/media/printmedia/MCCIA_Terms_of_Use.pdf" target="_blank" rel="noopener">Terms of Use</a><a href="https://mcciapune.com/media/printmedia/MCCIA_Privacy_Policy.pdf" target="_blank" rel="noopener">Privacy Policy</a></p>
+        <p class="aistudio-mf-copy">Copyright &copy; MCCIA 2026. All rights reserved.</p>
+        <p class="aistudio-mf-copy">Managed by Pixaflip Technologies Pune</p>
+      </div>
+      <div class="aistudio-mf-social">
+        <h3>Stay Connected</h3>
+        <div class="aistudio-mf-icons">
+          <a href="https://twitter.com/MCCIA_Pune" target="_blank" rel="noopener" class="aistudio-mf-icon mf-tw" aria-label="MCCIA on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg></a>
+          <a href="https://www.youtube.com/punemccia" target="_blank" rel="noopener" class="aistudio-mf-icon mf-yt" aria-label="MCCIA on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+          <a href="https://www.facebook.com/punemccia" target="_blank" rel="noopener" class="aistudio-mf-icon mf-fb" aria-label="MCCIA on Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+          <a href="https://www.linkedin.com/company/mcciapune/" target="_blank" rel="noopener" class="aistudio-mf-icon mf-li" aria-label="MCCIA on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.738-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg></a>
+          <a href="https://www.instagram.com/mccia.pune/" target="_blank" rel="noopener" class="aistudio-mf-icon mf-ig" aria-label="MCCIA on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+          <a href="https://api.whatsapp.com/send?phone=0918806109000" target="_blank" rel="noopener" class="aistudio-mf-icon mf-wa" aria-label="MCCIA on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- PREVIEW-ONLY END -->
+</body>
+</html>
