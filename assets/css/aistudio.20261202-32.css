@@ -4114,3 +4114,8 @@ img.aistudio-mccia-logo { max-width: none; }
 #ai-studio #sec-faq .aistudio-section-intro { max-width: none !important; }
 @media (min-width: 1101px) { #ai-studio .aistudio-section-intro { width: max-content; max-width: calc(100vw - 112px) !important; } }
 @media (max-width: 1100px) { #ai-studio .aistudio-section-intro { width: auto; max-width: 100% !important; } }
+/* Offering cards: only the paragraph is justified; title and tagline stay left-aligned so word spacing is even. */
+#ai-studio .aistudio-offering-title, #ai-studio .aistudio-offering-tagline { text-align: left; text-justify: auto; word-spacing: normal; hyphens: none; -webkit-hyphens: none; }
+/* Section header spacing: same gap under every section header. */
+#ai-studio #sec-faq .aistudio-section-header { margin-bottom: 36px; }
+@media (min-width: 768px) { #ai-studio #sec-process .aistudio-section-header { margin-bottom: 36px; } }
