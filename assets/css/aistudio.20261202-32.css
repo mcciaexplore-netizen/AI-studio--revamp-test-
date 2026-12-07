@@ -4098,3 +4098,4 @@ img.aistudio-mccia-logo { max-width: none; }
 
 /* FAQ: darker dividers between questions. */
 #ai-studio #sec-faq .aistudio-faq-item { border-top: 1px solid #94a3b8; }
+#ai-studio #sec-faq .aistudio-faq-trigger span:first-child { font-weight: 500 !important; }
