@@ -4119,3 +4119,6 @@ img.aistudio-mccia-logo { max-width: none; }
 /* Section header spacing: same gap under every section header. */
 #ai-studio #sec-faq .aistudio-section-header { margin-bottom: 36px; }
 @media (min-width: 768px) { #ai-studio #sec-process .aistudio-section-header { margin-bottom: 36px; } }
+/* Process / Studio Offerings subheading is the longest: shrink slightly on mid-width screens so it stays on one line. */
+@media (min-width: 1101px) and (max-width: 1919px) { #ai-studio #sec-process .aistudio-section-intro { font-size: min(1.0625rem, calc((100vw - 112px) / 72)) !important; } }
+@media (min-width: 1101px) { #sec-process .aistudio-process-offerings-ready > .aistudio-section-header .aistudio-section-intro { max-width: calc(100vw - 112px) !important; } }
