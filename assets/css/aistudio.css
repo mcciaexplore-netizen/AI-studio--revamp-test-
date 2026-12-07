@@ -4055,3 +4055,13 @@ img.aistudio-mccia-logo { max-width: none; }
 @media (prefers-reduced-motion: no-preference) {
   #sec-process .aistudio-process-card[data-step-arrow]::after { transition: opacity .3s ease; }
 }
+
+/* Offerings: equal-size buttons, even word spacing, buttons sit on the same line */
+#sec-offerings .aistudio-offering-card, #sec-process .aistudio-offering-card { display: flex; flex-direction: column; }
+#ai-studio .aistudio-offering-checkout {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  box-sizing: border-box; width: 15.5rem; max-width: 100%; min-height: 44px; margin-top: auto; white-space: nowrap;
+}
+#ai-studio .aistudio-offering-title, #ai-studio .aistudio-offering-tagline, #ai-studio .aistudio-offering-body {
+  text-align: left; word-spacing: normal; hyphens: none; -webkit-hyphens: none; text-wrap: pretty;
+}
