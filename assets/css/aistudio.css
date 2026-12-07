@@ -4101,3 +4101,10 @@ img.aistudio-mccia-logo { max-width: none; }
 #ai-studio #sec-faq .aistudio-faq-trigger span:first-child { font-weight: 500 !important; }
 /* FAQ: questions block stretches to the full section width (aligned with the heading). */
 #ai-studio #sec-faq .aistudio-faq-accordion { max-width: none !important; width: 100%; margin-left: 0; margin-right: 0; }
+
+/* Closing CTA card and footer bar: MCCIA logo blue. Phone number sits beside the email. */
+#ai-studio #sec-cta.aistudio-cta-section { background: #1c67a9 !important; box-shadow: 0 20px 48px rgba(28,103,169,.28) !important; }
+.aistudio-mf-bar { background: #1c67a9; }
+#ai-studio #sec-cta .aistudio-cta-contact-sep { margin: 0 10px; opacity: .6; }
+#ai-studio #sec-cta .aistudio-cta-phone { white-space: nowrap; }
+@media (max-width: 767px) { #ai-studio #sec-cta .aistudio-cta-contact-sep { display: none; } #ai-studio #sec-cta .aistudio-cta-phone { display: block; margin-top: 10px; } }
