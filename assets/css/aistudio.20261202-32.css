@@ -4035,3 +4035,8 @@ img.aistudio-mccia-logo { max-width: none; }
   #sec-programs .mp-line { height: calc(clamp(20rem, 44vh, 26.25rem) - 3rem); }
   #sec-programs .mp-info-card { padding: 1.75rem 2.25rem; }
 }
+
+/* About: text column is only as wide as its text; the timeline cards take all the remaining width */
+@media (min-width: 901px) {
+  #ai-studio #sec-about .aistudio-about-grid { grid-template-columns: minmax(0, 40rem) minmax(0, 1fr); column-gap: 24px; }
+}
