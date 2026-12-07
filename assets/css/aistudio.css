@@ -4063,5 +4063,5 @@ img.aistudio-mccia-logo { max-width: none; }
   box-sizing: border-box; width: 15.5rem; max-width: 100%; min-height: 44px; margin-top: auto; white-space: nowrap;
 }
 #ai-studio .aistudio-offering-title, #ai-studio .aistudio-offering-tagline, #ai-studio .aistudio-offering-body {
-  text-align: left; word-spacing: normal; hyphens: none; -webkit-hyphens: none; text-wrap: pretty;
+  text-align: justify; text-justify: inter-word; word-spacing: normal; hyphens: auto; -webkit-hyphens: auto; text-wrap: pretty;
 }
