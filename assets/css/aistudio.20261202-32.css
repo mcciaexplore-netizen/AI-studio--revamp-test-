@@ -4095,3 +4095,8 @@ img.aistudio-mccia-logo { max-width: none; }
   #ai-studio #sec-programs .pc-body { padding: 20px 20px 24px; }
 }
 @media (min-width: 1920px) { #ai-studio #sec-programs .pc-grid { gap: 1.5rem; } }
+
+/* FAQ: full-width rows with clearly visible dividers. */
+#ai-studio #sec-faq .aistudio-faq-accordion { max-width: none !important; width: 100%; margin-left: 0; margin-right: 0; }
+#ai-studio #sec-faq .aistudio-faq-item { border-top: 1px solid #94a3b8; }
+#ai-studio #sec-faq .aistudio-faq-item:last-child { border-bottom: 1px solid #94a3b8; }
