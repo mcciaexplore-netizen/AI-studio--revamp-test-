@@ -4066,3 +4066,13 @@ img.aistudio-mccia-logo { max-width: none; }
   text-align: justify; text-justify: inter-word; word-spacing: normal; hyphens: auto; -webkit-hyphens: auto; text-wrap: pretty;
 }
 #ai-studio #sec-process .aistudio-offerings-row .aistudio-offering-checkout { align-self: center; margin-left: auto; margin-right: auto; }
+
+/* Impact cards: a bit bigger, wider and taller, with a smaller gap so the padding reads less. */
+@media (min-width: 821px) {
+  #ai-studio #sec-impact .aistudio-impact-groups { grid-template-columns: repeat(2, minmax(0, 600px)) !important; column-gap: clamp(24px, 3vw, 56px); }
+}
+#ai-studio #sec-impact .aistudio-impact-group-card { padding: 30px 30px !important; }
+#ai-studio #sec-impact .aistudio-impact-stat-items { gap: 22px !important; }
+@media (min-width: 1920px) {
+  #ai-studio #sec-impact .aistudio-impact-groups { max-width: 85rem !important; grid-template-columns: repeat(2, minmax(0, 37.5rem)) !important; }
+}
