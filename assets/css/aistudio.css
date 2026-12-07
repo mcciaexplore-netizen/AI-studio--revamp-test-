@@ -3978,3 +3978,24 @@ svg[width][height] { flex-shrink: 0; }
 @media (min-width: 2560px) {
   html { font-size: clamp(22px, 0.75vw + 3px, 34px); }
 }
+
+/* ---- Responsive pass, part 2: higher-specificity phone fixes (earlier patches use #ai-studio and !important) ---- */
+@media (max-width: 599px) {
+  #ai-studio .aistudio-section-label, #ai-studio .aistudio-impact-desc, #ai-studio .aistudio-filter-btn,
+  #ai-studio .aistudio-story-sector, #ai-studio .aistudio-story-city, #ai-studio .aistudio-story-founder,
+  #ai-studio .aistudio-story-tools-label, #ai-studio .aistudio-story-result, #ai-studio .aistudio-chip,
+  #ai-studio .aistudio-copy-btn-text, #ai-studio .aistudio-hero-badge, #ai-studio .aistudio-story-controls button,
+  #ai-studio .aistudio-hero-check-item,
+  #aistudio-contact-widget label, #aistudio-contact-widget select, #aistudio-contact-widget option, #aistudio-contact-widget button,
+  #aistudio-contact-widget small, #aistudio-contact-widget em, .aistudio-floating-connect-btn span, .aistudio-contact-panel span, .aistudio-contact-panel small, .aistudio-contact-panel em {
+    font-size: .875rem !important;
+  }
+}
+@media (max-width: 599px), (pointer: coarse) {
+  #ai-studio .aistudio-cta-contact-link, .aistudio-mf a, #aistudio-contact-close, .aistudio-contact-panel button,
+  #ai-studio .aistudio-story-controls button, #ai-studio .aistudio-filter-btn, #ai-studio .aistudio-copy-email-btn {
+    display: inline-flex; align-items: center; min-height: 44px; min-width: 44px;
+  }
+  #aistudio-contact-close { justify-content: center; }
+  .aistudio-mf a { padding-block: 4px; }
+}
