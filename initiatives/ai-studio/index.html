@@ -302,8 +302,8 @@
         },
         cards: [
           {
-            title: 'MCCIA App Hub',
-            tag: '',
+            title: 'App Hub',
+            tag: 'by MCCIA',
             tagline: 'One front office for every MCCIA application',
             features: [
               '6+ apps for MSMEs, in one place',
@@ -1121,7 +1121,7 @@
     var track;
     function render(staticMode) {
       root.classList.toggle('is-static', staticMode);
-      root.innerHTML = '<span class="aistudio-stats-live" aria-hidden="true"></span>' +
+      root.innerHTML =
         '<div class="aistudio-stats-viewport"><div class="aistudio-stat-track">' +
         list(false) + (staticMode || reduced ? '' : list(true)) + '</div></div>';
       track = root.querySelector('.aistudio-stat-track');
@@ -1171,6 +1171,10 @@
       if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
     }
   })();
+</script>
+<script>
+/* Hero fills the screen below the sticky header */
+(function(){var h=document.querySelector('.aistudio-preview-header');function set(){if(h)document.documentElement.style.setProperty('--aistudio-header-h',h.offsetHeight+'px');}set();window.addEventListener('resize',set,{passive:true});window.addEventListener('load',set);})();
 </script>
 </body>
 </html>

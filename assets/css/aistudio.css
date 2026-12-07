@@ -3796,3 +3796,55 @@ a.aistudio-app-card:hover .aistudio-offering-checkout { background: var(--aistud
 .aistudio-hubapps-custom-sub { display: block; margin-top: 2px; font-size: .9375rem; color: #475569; }
 @media (max-width: 991px) { .aistudio-hubapps-grid { grid-template-columns: repeat(2, 1fr); } .aistudio-hubapps-card:last-child { grid-column: 1 / -1; } }
 @media (max-width: 599px) { .aistudio-hubapps-grid { grid-template-columns: 1fr; } .aistudio-hubapps-card:last-child { grid-column: auto; } .aistudio-hubapps-custom { text-align: left; } }
+
+/* ===== Hero: fill the viewport (next section stays below the fold) ===== */
+#ai-studio .aistudio-hero {
+  min-height: calc(100vh - var(--aistudio-header-h, 90px));
+  min-height: calc(100svh - var(--aistudio-header-h, 90px));
+  padding-top: 40px;
+  padding-bottom: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+}
+#ai-studio .aistudio-hero > .aistudio-container { width: min(100% - 48px, 1440px); }
+#ai-studio .aistudio-hero .aistudio-stats-strip { margin-top: clamp(24px, 5vh, 56px); }
+.aistudio-stats-live { display: none !important; }
+
+/* ===== Snappy taps: no 300ms delay / double-tap zoom, no grey flash ===== */
+a, button, summary, [role="button"], input, select, textarea, label,
+.aistudio-nav-dot, .aistudio-faq-trigger { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+@media (max-width: 600px) {
+  #ai-studio .aistudio-hero { padding-top: 24px; padding-bottom: 24px; }
+  #ai-studio .aistudio-hero > .aistudio-container { width: min(100% - 32px, 1440px); }
+}
+@media (hover: none) { .aistudio-hero-stat-card, .aistudio-stats-strip { transition: none; } }
+
+/* ===== About: justified text; timeline moved below and centred ===== */
+@media (min-width: 901px) {
+  #sec-about .aistudio-about-grid { grid-template-columns: 1fr; gap: 48px; align-items: start; }
+  #sec-about .aistudio-timeline-stack { width: min(900px, 100%); margin: 0 auto; }
+}
+#ai-studio #sec-about .aistudio-about-lead,
+#ai-studio #sec-about .aistudio-about-body { text-align: justify; text-justify: inter-word; hyphens: auto; -webkit-hyphens: auto; }
+
+/* ===== About: side by side again (overrides the stacked layout above); no word hyphenation ===== */
+@media (min-width: 901px) {
+  #sec-about .aistudio-about-grid { grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+  #sec-about .aistudio-timeline-stack { width: auto; margin: 0; }
+}
+#ai-studio #sec-about .aistudio-about-lead,
+#ai-studio #sec-about .aistudio-about-body { hyphens: none; -webkit-hyphens: none; }
+
+/* About: timeline sits lower, its bottom edge level with the quote line */
+@media (min-width: 901px) {
+  #sec-about .aistudio-about-grid { align-items: end; }
+  #sec-about .aistudio-about-grid > div:last-child { align-self: end; }
+  #sec-about .aistudio-timeline-stack { padding-top: 0; padding-bottom: 0; }
+}
+
+/* About: card bottom edge meets the visible baseline of the quote text (line box has leading below the glyphs) */
+@media (min-width: 901px) {
+  #sec-about .aistudio-about-grid > div:last-child { margin-bottom: 7px; }
+}
