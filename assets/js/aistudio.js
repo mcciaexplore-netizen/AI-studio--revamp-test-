@@ -17,6 +17,7 @@
     initStories();
     initProgramTimeline();
     initContactWidget();
+    initTouchNav();
   });
 
   function initPreviewNav() {
@@ -26,6 +27,53 @@
     button.addEventListener('click', function () {
       var open = nav.classList.toggle('aistudio-preview-nav-open');
       button.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+
+
+  // Touch / keyboard / TV-remote navigation: tap opens a dropdown, Esc and outside taps close it,
+  // and choosing a link closes the mobile menu.
+  function initTouchNav() {
+    var nav = document.getElementById('aistudio-preview-nav');
+    var toggle = document.getElementById('aistudio-preview-nav-toggle');
+    if (!nav) return;
+    var dropdowns = nav.querySelectorAll('.aistudio-preview-dropdown');
+    function closeDropdowns(except) {
+      Array.prototype.forEach.call(dropdowns, function (d) {
+        if (d === except) return;
+        d.classList.remove('is-open');
+        var b = d.querySelector('.aistudio-preview-dropdown-btn');
+        if (b) b.setAttribute('aria-expanded', 'false');
+      });
+    }
+    function closeMenu() {
+      if (nav.classList.contains('aistudio-preview-nav-open')) {
+        nav.classList.remove('aistudio-preview-nav-open');
+        if (toggle) toggle.setAttribute('aria-expanded', 'false');
+      }
+    }
+    Array.prototype.forEach.call(dropdowns, function (d) {
+      var b = d.querySelector('.aistudio-preview-dropdown-btn');
+      if (!b) return;
+      b.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var open = !d.classList.contains('is-open');
+        closeDropdowns(d);
+        d.classList.toggle('is-open', open);
+        b.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    });
+    nav.addEventListener('click', function (e) {
+      if (e.target.closest && e.target.closest('a')) { closeDropdowns(); closeMenu(); }
+    });
+    document.addEventListener('click', function (e) {
+      if (!nav.contains(e.target) && !(toggle && toggle.contains(e.target))) closeDropdowns();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape') return;
+      var hadOpen = nav.querySelector('.is-open') || nav.classList.contains('aistudio-preview-nav-open');
+      closeDropdowns(); closeMenu();
+      if (hadOpen && toggle) toggle.focus();
     });
   }
 

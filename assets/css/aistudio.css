@@ -3848,3 +3848,133 @@ a, button, summary, [role="button"], input, select, textarea, label,
 @media (min-width: 901px) {
   #sec-about .aistudio-about-grid > div:last-child { margin-bottom: 7px; }
 }
+
+/* =====================================================================
+   RESPONSIVE PASS (layout only; no colours, fonts, copy or content change)
+   Layered after the existing rules on purpose so earlier patches stay intact.
+   ===================================================================== */
+
+/* ---- Foundations ---- */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+*, *::before, *::after { box-sizing: border-box; }
+img, video, svg, canvas { max-width: 100%; height: auto; }
+iframe { max-width: 100%; }
+p, li, h1, h2, h3, h4, a, td, th, dd { overflow-wrap: anywhere; }
+/* keep icons in buttons from being squashed by the rule above */
+svg[width][height] { flex-shrink: 0; }
+
+/* ---- Readable paragraph width (about 70 characters) ---- */
+#ai-studio .aistudio-about-lead, #ai-studio .aistudio-about-body,
+#ai-studio .aistudio-section-intro, #ai-studio .aistudio-hero-text { max-width: min(70ch, 100%); }
+
+/* ---- Touch / keyboard / TV-remote focus ring ---- */
+:where(a, button, summary, input, select, textarea, [role="button"], [tabindex]):focus-visible {
+  outline: 3px solid #14508F;
+  outline-offset: 3px;
+}
+.aistudio-preview-dropdown-menu a:focus-visible { outline-color: #fff; outline-offset: -3px; }
+
+/* ---- Dropdowns: also open by tap (JS toggles .is-open) ---- */
+.aistudio-preview-dropdown.is-open > .aistudio-preview-dropdown-menu { display: block; }
+.aistudio-preview-dropdown.is-open > .aistudio-preview-dropdown-menu-wide { display: grid; }
+.aistudio-preview-dropdown.is-open > .aistudio-preview-dropdown-btn svg { transform: rotate(180deg); }
+
+/* ---- Notches / rounded corners ---- */
+.aistudio-preview-header-container { padding-inline: env(safe-area-inset-left) env(safe-area-inset-right); }
+.aistudio-floating-connect-btn, .aistudio-contact-widget { right: max(12px, env(safe-area-inset-right)); bottom: max(12px, env(safe-area-inset-bottom)); }
+.aistudio-preview-footer { padding-bottom: max(25px, env(safe-area-inset-bottom)); }
+
+/* ---- Phones (under 600px) ---- */
+@media (max-width: 599px) {
+  /* nothing under 14px */
+  .aistudio-stat-label, .aistudio-section-label, .aistudio-ap-tag, .aistudio-impact-desc, .aistudio-filter-btn,
+  .aistudio-story-sector, .aistudio-story-city, .aistudio-story-founder, .aistudio-story-tools-label,
+  .aistudio-story-result, .aistudio-chip, .aistudio-copy-btn-text, .aistudio-ep-eyebrow, .aistudio-ep-toggle-label,
+  .aistudio-ep-badge, .aistudio-ep-label, .aistudio-pp-sum-extra, .aistudio-price-footnote,
+  #ai-studio label, #ai-studio small, #ai-studio select, #ai-studio option { font-size: max(.875rem, 1em) !important; }
+  /* hamburger: 44 x 44 */
+  .aistudio-preview-nav-toggle { min-width: 44px; min-height: 44px; display: inline-grid; place-items: center; }
+  /* stats marquee label stays inline with its number */
+  .aistudio-stat { gap: 8px; }
+}
+
+/* ---- Touch screens: 44px targets with a little room between them ---- */
+@media (pointer: coarse) {
+  .aistudio-preview-nav-toggle, .aistudio-offering-checkout, .aistudio-filter-btn, .aistudio-ep-opt,
+  .aistudio-copy-email-btn, .aistudio-cta-contact-link, .aistudio-faq-trigger, .aistudio-btn,
+  .aistudio-preview-login-btn, .aistudio-preview-dropdown-btn, .aistudio-preview-nav-link,
+  .aistudio-preview-dropdown-menu a, .aistudio-story-nav button, .aistudio-story-arrow,
+  .aistudio-ap-btn, .aistudio-pp-btn, .aistudio-back-link {
+    min-height: 44px; min-width: 44px;
+  }
+  .aistudio-offering-checkout, .aistudio-filter-btn, .aistudio-ep-opt, .aistudio-copy-email-btn, .aistudio-ap-btn, .aistudio-pp-btn {
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  .aistudio-filter-btn, .aistudio-ep-opt { padding-inline: 16px; }
+  .aistudio-stories-controls button, .aistudio-story-controls button, button[aria-label*="revious"], button[aria-label*="ext"] { min-width: 44px; min-height: 44px; }
+  .aistudio-preview-footer a { display: inline-block; padding-block: 12px; }
+  .aistudio-preview-footer li a, .aistudio-preview-footer-bottom a { min-height: 44px; display: inline-flex; align-items: center; }
+  .aistudio-filter-btn + .aistudio-filter-btn, .aistudio-ep-opt + .aistudio-ep-opt { margin-inline-start: 4px; }
+}
+
+/* ---- Hover-only effects must not stick on touch screens ---- */
+@media (hover: none) {
+  #ai-studio .aistudio-process-card:hover, #ai-studio .aistudio-offering-card:hover, #ai-studio .aistudio-timeline-card:hover,
+  #ai-studio .aistudio-impact-group-card:hover, #sec-programs .mp-info-card:hover, .aistudio-ap-card:hover {
+    translate: none; transform: none;
+  }
+}
+
+/* ---- Team-size toggle and filters wrap or scroll inside themselves, never the page ---- */
+.aistudio-ep-toggle, .aistudio-ep-opts, .aistudio-story-filters, .aistudio-stories-filters { flex-wrap: wrap; max-width: 100%; }
+
+/* ---- Tablet portrait (600px and up): two columns where it fits ---- */
+@media (min-width: 600px) and (max-width: 900px) {
+  .aistudio-ap-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* ---- Icon / card grids adapt by themselves ---- */
+.aistudio-hubapps-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+.aistudio-hubapps-grid > .aistudio-hubapps-card:last-child { grid-column: auto; }
+
+/* ---- Landscape phones: do not let the sticky header eat the screen ---- */
+@media (max-height: 500px) and (orientation: landscape) {
+  .aistudio-preview-header-container { min-height: 52px; }
+  .aistudio-mccia-logo { width: 120px; }
+  .aistudio-preview-banner { display: none; }
+  #ai-studio .aistudio-hero { min-height: 0; padding-block: 24px; }
+}
+
+/* ---- Reduced motion ---- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; }
+}
+
+/* ---- Large desktop and TV (1920px and up): scale the root so rem-based type and spacing grow gently ---- */
+@media (min-width: 1920px) {
+  html { font-size: clamp(16px, 0.5vw + 12px, 22px); }
+  /* page shells: rem based so they grow with the type instead of leaving empty bands */
+  .aistudio-container, .aistudio-preview-footer-container,
+  #sec-about > .aistudio-container, #ai-studio .aistudio-container:not(.mp-head), #sec-process > .aistudio-container,
+  #ai-studio #sec-programs > .mp-stage, #ai-studio .aistudio-hero > .aistudio-container {
+    width: min(102.5rem, calc(100% - 7rem));
+  }
+  #sec-cta .aistudio-container { width: min(95rem, calc(100% - 4rem)) !important; }
+  #ai-studio #sec-cta.aistudio-cta-section { width: min(102.5rem, calc(100% - 7rem)) !important; }
+  #sec-programs .mp-display { width: min(100%, 80rem); }
+  #sec-process .aistudio-offerings-row { max-width: 93.75rem; }
+  #sec-impact .aistudio-impact-groups { max-width: 68.75rem; }
+  #sec-faq .aistudio-faq-accordion { max-width: 62.5rem; }
+  #sec-pricing .aistudio-section-header, #sec-pricing .aistudio-back-link, .aistudio-pp-grid, .aistudio-pp-sums,
+  .aistudio-price-footnote, .aistudio-pp-stage { max-width: 75rem; }
+  .aistudio-ep-wrap, .aistudio-hubapps-wrap, #ai-studio .aistudio-metrics-strip { width: min(65rem, calc(100% - 2rem)); max-width: 65rem; }
+  .aistudio-stats-strip { width: min(70rem, 100%); }
+  .aistudio-preview-header-container { min-height: 5.625rem; }
+  .aistudio-mccia-logo { width: 11.875rem; }
+  .aistudio-preview-logo { width: 18.75rem; }
+}
+/* ---- QHD / 4K TV (2560px and up): keep growing so reading distance still works ---- */
+@media (min-width: 2560px) {
+  html { font-size: clamp(22px, 0.75vw + 3px, 34px); }
+}
