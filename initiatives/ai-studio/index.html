@@ -599,52 +599,54 @@
 
     <!-- 5.6 MONTHLY PROGRAMS -->
     <section class="aistudio-section" id="sec-programs" aria-labelledby="aistudio-programs-heading">
-      <div class="mp-stage">
-        <div class="aistudio-container mp-head">
+      <div class="aistudio-container">
         <div class="aistudio-section-header">
           <h2 id="aistudio-programs-heading" class="aistudio-section-title">Monthly Programs</h2>
           <p class="aistudio-section-intro">
             Recurring community-driven events to keep MSMEs engaged, inspired, and growing with AI every month:
           </p>
         </div>
-      </div>
-        <div class="mp-line" aria-hidden="true"><span class="mp-line-fill"></span><i class="mp-node mp-node-one"></i><i class="mp-node mp-node-two"></i></div>
-        <div class="mp-display">
-          <div class="mp-screen mp-screen-one mp-screen-active" data-screen="0">
-            <div class="mp-program-visual">
-              <img width="1265" height="846" decoding="async"
+        <div class="pc-grid">
+          <article class="pc-card">
+            <div class="pc-media">
+              <img width="1265" height="846" decoding="async" loading="lazy"
                 src="../../assets/images/ai-hackathon.jpg"
-                alt="AI Hackathon – participants building solutions on laptops during an MCCIA session"
-                loading="lazy"
-              >
+                alt="AI Hackathon – participants building solutions on laptops during an MCCIA session">
             </div>
-          </div>
-          <article class="mp-screen mp-screen-two" data-screen="1">
-            <div class="mp-info-card">
-              <h3 class="aistudio-program-title">AI Hackathon</h3>
-              <p class="aistudio-program-desc">
-                A monthly intensive where MSME teams tackle real business challenges using AI tools, racing to build, test, and present working solutions. The best implementations get featured and mentored for deployment.
-              </p>
+            <div class="pc-body">
+              <h3 class="pc-title">AI Hackathon</h3>
+              <p class="pc-desc">A monthly intensive where MSME teams tackle real business challenges using AI tools, racing to build, test, and present working solutions. The best implementations get featured and mentored for deployment.</p>
             </div>
           </article>
-          <div class="mp-screen mp-screen-three" data-screen="2">
-            <div class="mp-program-visual">
-              <img width="1347" height="841" decoding="async"
+          <article class="pc-card">
+            <div class="pc-media">
+              <img width="1347" height="841" decoding="async" loading="lazy"
                 src="../../assets/images/tech-pe-charcha.jpg"
-                alt="Tech Pe Charcha – entrepreneurs and AI practitioners in conversation at an MCCIA roundtable"
-                loading="lazy"
-              >
+                alt="Tech Pe Charcha – entrepreneurs and AI practitioners in conversation at an MCCIA roundtable">
             </div>
-          </div>
-          <article class="mp-screen mp-screen-four" data-screen="3">
-            <div class="mp-info-card">
-              <h3 class="aistudio-program-title">Tech Pe Charcha</h3>
-              <p class="aistudio-program-desc">
-                An insightful monthly roundtable where entrepreneurs, professionals, and AI practitioners come together to share experiences, explore new tools, and discuss practical AI adoption challenges in local business contexts.
-              </p>
+            <div class="pc-body">
+              <h3 class="pc-title">Tech Pe Charcha</h3>
+              <p class="pc-desc">An insightful monthly roundtable where entrepreneurs, professionals, and AI practitioners come together to share experiences, explore new tools, and discuss practical AI adoption challenges in local business contexts.</p>
+            </div>
+          </article>
+          <!-- Cards 3 and 4 are placeholders. To fill one in: add an <img> inside .pc-media, write the title and
+               description, then delete the "pc-card-empty" class and the aria-hidden attribute. -->
+          <article class="pc-card pc-card-empty" aria-hidden="true">
+            <div class="pc-media"></div>
+            <div class="pc-body">
+              <h3 class="pc-title"></h3>
+              <p class="pc-desc"></p>
+            </div>
+          </article>
+          <article class="pc-card pc-card-empty" aria-hidden="true">
+            <div class="pc-media"></div>
+            <div class="pc-body">
+              <h3 class="pc-title"></h3>
+              <p class="pc-desc"></p>
             </div>
           </article>
         </div>
+      </div>
     </section>
 
     <!-- 5.7 FEATURED STORIES (6 MSME Cards with Filter Chips) -->

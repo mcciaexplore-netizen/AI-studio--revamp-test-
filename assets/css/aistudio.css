@@ -4076,3 +4076,22 @@ img.aistudio-mccia-logo { max-width: none; }
 @media (min-width: 1920px) {
   #ai-studio #sec-impact .aistudio-impact-groups { max-width: 85rem !important; grid-template-columns: repeat(2, minmax(0, 37.5rem)) !important; }
 }
+
+/* ===== Monthly Programs: static image-on-top cards (replaces the pinned scroll stage) ===== */
+#ai-studio #sec-programs { min-height: 0 !important; height: auto !important; padding-top: 56px !important; padding-bottom: 56px !important; }
+#ai-studio #sec-programs .aistudio-section-header { margin-bottom: 36px; }
+#ai-studio #sec-programs .pc-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 24px; align-items: stretch; }
+#ai-studio #sec-programs .pc-card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid var(--aistudio-color-border); border-radius: 24px; background: #fff; box-shadow: 0 12px 30px rgba(15,23,42,.08), 0 2px 6px rgba(15,23,42,.04); transition: translate .3s ease, box-shadow .3s ease; }
+#ai-studio #sec-programs .pc-media { aspect-ratio: 16 / 10; overflow: hidden; background: linear-gradient(135deg, #e8f0fb, #eaf7f1); }
+#ai-studio #sec-programs .pc-media img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#ai-studio #sec-programs .pc-body { flex: 1; padding: 24px 24px 28px; }
+#ai-studio #sec-programs .pc-title { margin: 0 0 10px; font-size: 1.35rem; font-weight: 700; line-height: 1.25; letter-spacing: -0.02em; color: var(--c-head, #0f172a); }
+#ai-studio #sec-programs .pc-desc { margin: 0; max-width: none; font-size: 1rem; line-height: 1.7; color: var(--aistudio-text-secondary); text-align: left; }
+@media (hover: hover) { #ai-studio #sec-programs .pc-card:hover { translate: 0 -6px; box-shadow: 0 18px 40px rgba(15,23,42,.12); } }
+@media (max-width: 1100px) { #ai-studio #sec-programs .pc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) {
+  #ai-studio #sec-programs { padding-top: 40px !important; padding-bottom: 40px !important; }
+  #ai-studio #sec-programs .pc-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  #ai-studio #sec-programs .pc-body { padding: 20px 20px 24px; }
+}
+@media (min-width: 1920px) { #ai-studio #sec-programs .pc-grid { gap: 1.5rem; } }
