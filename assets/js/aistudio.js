@@ -16,6 +16,7 @@
     initOfferings();
     initStories();
     initProgramTimeline();
+    initProgramSlider();
     initContactWidget();
     initTouchNav();
     initProcessArrows();
@@ -431,6 +432,72 @@
       });
     }
     selectOffering(0);
+  }
+
+  // Monthly Programs: cards drift sideways like the hero stats strip. Scrolling down pushes them left
+  // (they leave on the left and enter from the right), scrolling up reverses them. Paused on hover/focus.
+  function initProgramSlider() {
+    var grid = document.querySelector('#sec-programs .pc-grid');
+    if (!grid) return;
+    var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced) return; // CSS shows a plain swipeable row instead
+    var viewport = document.createElement('div');
+    viewport.className = 'pc-viewport';
+    grid.parentNode.insertBefore(viewport, grid);
+    viewport.appendChild(grid);
+    var originals = Array.prototype.slice.call(grid.children);
+    var setW = 0, x = 0, boost = 0, last = 0, lastY = window.scrollY, running = false, paused = false, raf = 0;
+
+    function build() {
+      Array.prototype.slice.call(grid.querySelectorAll('[data-pc-clone]')).forEach(function (c) { c.remove(); });
+      var first = originals[0];
+      var gap = parseFloat(getComputedStyle(grid).columnGap) || 0;
+      var one = 0;
+      originals.forEach(function (c) { one += c.getBoundingClientRect().width + gap; });
+      setW = one;
+      var sets = Math.max(2, Math.ceil(viewport.clientWidth / setW) + 1);
+      for (var i = 0; i < sets; i++) {
+        originals.forEach(function (c) {
+          var k = c.cloneNode(true);
+          k.setAttribute('data-pc-clone', '');
+          k.setAttribute('aria-hidden', 'true');
+          Array.prototype.forEach.call(k.querySelectorAll('a,button'), function (el) { el.tabIndex = -1; });
+          grid.appendChild(k);
+        });
+      }
+      x = ((x % setW) + setW) % setW * -1;
+    }
+    function frame(now) {
+      raf = 0;
+      if (!running) return;
+      var dt = Math.min(64, now - (last || now)) / 1000;
+      last = now;
+      var y = window.scrollY, dy = y - lastY; lastY = y;
+      // scroll speed becomes a sideways push; it eases back to the gentle drift when scrolling stops
+      var target = Math.max(-900, Math.min(900, -dy * 55 / Math.max(dt, .008) / 60));
+      boost += (target - boost) * Math.min(1, dt * 7);
+      var base = paused ? 0 : -38;
+      x += (base + boost) * dt;
+      if (x <= -setW) x += setW;
+      if (x > 0) x -= setW;
+      grid.style.transform = 'translate3d(' + x.toFixed(2) + 'px,0,0)';
+      raf = requestAnimationFrame(frame);
+    }
+    function start() { if (!running) { running = true; last = 0; lastY = window.scrollY; raf = requestAnimationFrame(frame); } }
+    function stop() { running = false; if (raf) { cancelAnimationFrame(raf); raf = 0; } }
+
+    document.documentElement.classList.add('pc-slider-on');
+    build();
+    window.addEventListener('resize', function () { build(); }, { passive: true });
+    window.addEventListener('load', build);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (e) { if (e[0].isIntersecting) start(); else stop(); }, { rootMargin: '120px' }).observe(viewport);
+    } else { start(); }
+    viewport.addEventListener('mouseenter', function () { paused = true; });
+    viewport.addEventListener('mouseleave', function () { paused = false; });
+    viewport.addEventListener('focusin', function () { paused = true; });
+    viewport.addEventListener('focusout', function () { paused = false; });
+    document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else if (viewport.getBoundingClientRect().bottom > 0) start(); });
   }
 
   function initProgramTimeline() {

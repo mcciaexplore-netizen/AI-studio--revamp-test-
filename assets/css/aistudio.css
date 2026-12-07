@@ -4122,3 +4122,14 @@ img.aistudio-mccia-logo { max-width: none; }
 /* Process / Studio Offerings subheading is the longest: shrink slightly on mid-width screens so it stays on one line. */
 @media (min-width: 1101px) and (max-width: 1919px) { #ai-studio #sec-process .aistudio-section-intro { font-size: min(1.0625rem, calc((100vw - 112px) / 72)) !important; } }
 @media (min-width: 1101px) { #sec-process .aistudio-process-offerings-ready > .aistudio-section-header .aistudio-section-intro { max-width: calc(100vw - 112px) !important; } }
+
+/* Monthly Programs: sliding row (JS adds .pc-slider-on; without JS or with reduced motion it is a normal grid / swipeable row). */
+.pc-slider-on #ai-studio #sec-programs .pc-viewport, #ai-studio #sec-programs .pc-viewport { overflow: hidden; margin: -16px 0; padding: 16px 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); }
+.pc-slider-on #ai-studio #sec-programs .pc-grid { display: flex; flex-wrap: nowrap; gap: 24px; width: max-content; will-change: transform; }
+.pc-slider-on #ai-studio #sec-programs .pc-card { flex: 0 0 clamp(280px, 24vw, 400px); }
+@media (min-width: 1920px) { .pc-slider-on #ai-studio #sec-programs .pc-card { flex-basis: 24rem; } .pc-slider-on #ai-studio #sec-programs .pc-grid { gap: 1.5rem; } }
+@media (max-width: 600px) { .pc-slider-on #ai-studio #sec-programs .pc-card { flex-basis: 82vw; } }
+@media (prefers-reduced-motion: reduce) {
+  #ai-studio #sec-programs .pc-grid { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 4px 16px; }
+  #ai-studio #sec-programs .pc-card { flex: 0 0 min(320px, 82vw); scroll-snap-align: start; }
+}
