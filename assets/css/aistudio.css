@@ -4108,3 +4108,4 @@ img.aistudio-mccia-logo { max-width: none; }
 #ai-studio #sec-cta .aistudio-cta-contact-sep { margin: 0 10px; opacity: .6; }
 #ai-studio #sec-cta .aistudio-cta-phone { white-space: nowrap; }
 @media (max-width: 767px) { #ai-studio #sec-cta .aistudio-cta-contact-sep { display: none; } #ai-studio #sec-cta .aistudio-cta-phone { display: block; margin-top: 10px; } }
+#ai-studio #sec-cta.aistudio-cta-section { padding: 38px 0 40px !important; }
