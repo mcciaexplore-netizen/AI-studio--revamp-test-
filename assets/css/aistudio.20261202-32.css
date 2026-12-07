@@ -3885,7 +3885,7 @@ svg[width][height] { flex-shrink: 0; }
 .aistudio-preview-footer { padding-bottom: max(25px, env(safe-area-inset-bottom)); }
 
 /* ---- Phones (under 600px) ---- */
-@media (max-width: 599px) {
+@media (max-width: 767px) {
   /* nothing under 14px */
   .aistudio-stat-label, .aistudio-section-label, .aistudio-ap-tag, .aistudio-impact-desc, .aistudio-filter-btn,
   .aistudio-story-sector, .aistudio-story-city, .aistudio-story-founder, .aistudio-story-tools-label,
@@ -3933,10 +3933,6 @@ svg[width][height] { flex-shrink: 0; }
   .aistudio-ap-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-/* ---- Icon / card grids adapt by themselves ---- */
-.aistudio-hubapps-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
-.aistudio-hubapps-grid > .aistudio-hubapps-card:last-child { grid-column: auto; }
-
 /* ---- Landscape phones: do not let the sticky header eat the screen ---- */
 @media (max-height: 500px) and (orientation: landscape) {
   .aistudio-preview-header-container { min-height: 52px; }
@@ -3980,7 +3976,7 @@ svg[width][height] { flex-shrink: 0; }
 }
 
 /* ---- Responsive pass, part 2: higher-specificity phone fixes (earlier patches use #ai-studio and !important) ---- */
-@media (max-width: 599px) {
+@media (max-width: 767px) {
   #ai-studio .aistudio-section-label, #ai-studio .aistudio-impact-desc, #ai-studio .aistudio-filter-btn,
   #ai-studio .aistudio-story-sector, #ai-studio .aistudio-story-city, #ai-studio .aistudio-story-founder,
   #ai-studio .aistudio-story-tools-label, #ai-studio .aistudio-story-result, #ai-studio .aistudio-chip,
@@ -3999,3 +3995,6 @@ svg[width][height] { flex-shrink: 0; }
   #aistudio-contact-close { justify-content: center; }
   .aistudio-mf a { padding-block: 4px; }
 }
+
+/* header logo keeps its designed width (the flex cell it sits in is narrower than the logo on laptops) */
+img.aistudio-mccia-logo { max-width: none; }
