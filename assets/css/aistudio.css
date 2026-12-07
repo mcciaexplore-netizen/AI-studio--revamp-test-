@@ -4099,6 +4099,5 @@ img.aistudio-mccia-logo { max-width: none; }
 /* FAQ: darker dividers between questions. */
 #ai-studio #sec-faq .aistudio-faq-item { border-top: 1px solid #94a3b8; }
 #ai-studio #sec-faq .aistudio-faq-trigger span:first-child { font-weight: 500 !important; }
-/* FAQ: dividers span the full section width; the questions themselves stay in the same place. */
+/* FAQ: questions block stretches to the full section width (aligned with the heading). */
 #ai-studio #sec-faq .aistudio-faq-accordion { max-width: none !important; width: 100%; margin-left: 0; margin-right: 0; }
-#ai-studio #sec-faq .aistudio-faq-item { box-sizing: border-box; padding-inline: max(0px, calc((100% - 62.5rem) / 2)); }
