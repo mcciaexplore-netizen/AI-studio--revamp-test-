@@ -18,6 +18,7 @@
     initProgramTimeline();
     initContactWidget();
     initTouchNav();
+    initProcessArrows();
   });
 
   function initPreviewNav() {
@@ -75,6 +76,30 @@
       closeDropdowns(); closeMenu();
       if (hadOpen && toggle) toggle.focus();
     });
+  }
+
+
+  // Subtle step-to-step chevrons: measures the real gap between cards (it is flexible) and flags each card
+  // that has a following step either beside it ("across") or below it ("down").
+  function initProcessArrows() {
+    var cards = document.querySelectorAll('#sec-process .aistudio-process-card');
+    if (cards.length < 2) return;
+    function update() {
+      Array.prototype.forEach.call(cards, function (card, i) {
+        var next = cards[i + 1];
+        if (!next) { card.removeAttribute('data-step-arrow'); return; }
+        var a = card.getBoundingClientRect(), b = next.getBoundingClientRect();
+        var sameRow = Math.abs(a.top - b.top) < 8;
+        var gap = sameRow ? b.left - a.right : b.top - a.bottom;
+        if (gap < 16) { card.removeAttribute('data-step-arrow'); return; }
+        card.setAttribute('data-step-arrow', sameRow ? 'across' : 'down');
+        card.style.setProperty('--step-gap', Math.round(gap) + 'px');
+      });
+    }
+    update();
+    window.addEventListener('resize', update, { passive: true });
+    window.addEventListener('load', update);
+    if (window.ResizeObserver) new ResizeObserver(update).observe(cards[0].parentElement);
   }
 
   function initHeroGrid() {

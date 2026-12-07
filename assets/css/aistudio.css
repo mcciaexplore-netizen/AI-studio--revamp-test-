@@ -4040,3 +4040,18 @@ img.aistudio-mccia-logo { max-width: none; }
 @media (min-width: 901px) {
   #ai-studio #sec-about .aistudio-about-grid { grid-template-columns: minmax(0, 40rem) minmax(0, 1fr); column-gap: 24px; }
 }
+
+/* Process: subtle chevrons between the steps so the three cards read as one flow.
+   --step-gap is measured by a small script (the gap is flexible); 0 means "no arrow" */
+#sec-process .aistudio-process-card[data-step-arrow]::after {
+  content: ''; position: absolute; pointer-events: none; opacity: .5;
+  background: no-repeat center / 20px 20px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2314508F' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 5l7 7-7 7'/%3E%3C/svg%3E");
+}
+#sec-process .aistudio-process-card[data-step-arrow="across"]::after { top: 0; bottom: 0; left: 100%; width: var(--step-gap, 0px); }
+#sec-process .aistudio-process-card[data-step-arrow="down"]::after {
+  left: 0; right: 0; top: 100%; height: var(--step-gap, 0px);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2314508F' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 9l7 7 7-7'/%3E%3C/svg%3E");
+}
+@media (prefers-reduced-motion: no-preference) {
+  #sec-process .aistudio-process-card[data-step-arrow]::after { transition: opacity .3s ease; }
+}
