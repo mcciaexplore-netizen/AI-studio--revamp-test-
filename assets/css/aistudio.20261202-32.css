@@ -4134,3 +4134,5 @@ img.aistudio-mccia-logo { max-width: none; }
   #ai-studio #sec-programs .pc-card { flex: 0 0 min(320px, 82vw); scroll-snap-align: start; }
 }
 #ai-studio #sec-programs .pc-viewport { -webkit-mask-image: none !important; mask-image: none !important; }
+#ai-studio #sec-programs .pc-viewport { margin: -16px 0 -40px; padding: 16px 0 40px; }
+.pc-slider-on #ai-studio #sec-programs .pc-viewport { margin: -16px 0 -40px !important; padding: 16px 0 40px !important; }
