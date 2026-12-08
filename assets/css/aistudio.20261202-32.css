@@ -4157,3 +4157,4 @@ a.aistudio-app-card:hover .aistudio-offering-checkout,
   box-shadow: 0 12px 24px rgba(33, 161, 74, .3) !important;
 }
 #ai-studio .aistudio-hero-title .aistudio-highlight-green { color: #21a14a !important; }
+#ai-studio .aistudio-story-result { background: #21a14a !important; background-color: #21a14a !important; color: #fff !important; }
