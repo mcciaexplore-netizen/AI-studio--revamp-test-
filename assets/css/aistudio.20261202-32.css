@@ -4158,3 +4158,7 @@ a.aistudio-app-card:hover .aistudio-offering-checkout,
 }
 #ai-studio .aistudio-hero-title .aistudio-highlight-green { color: #21a14a !important; }
 #ai-studio .aistudio-story-result { background: #21a14a !important; background-color: #21a14a !important; color: #fff !important; }
+/* Story cards: equal height, "Adopted Tools" row pinned to the bottom of every card. */
+#ai-studio #aistudio-stories-grid { align-items: stretch; }
+#ai-studio #aistudio-stories-grid .aistudio-story-card { display: flex; flex-direction: column; height: auto; align-self: stretch; }
+#ai-studio #aistudio-stories-grid .aistudio-story-card .aistudio-story-tools { margin-top: auto; }
